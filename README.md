@@ -1,8 +1,7 @@
 
-<h1 align="center">📍 ETSIIT Go</h1>
+<h1 align="center">📍 ETSIIT Go. Tu guía por la ETSIIT.</h1> 
 
 <p align="center">
-  <b>Tu guía por la ETSIIT.</b><br>
   Aplicación Android de <i>Nuevos Paradigmas de Interacción</i> (NPI) para orientarse en la Escuela Técnica Superior de Ingenierías Informática y de Telecomunicación de la Universidad de Granada.
 </p>
 
