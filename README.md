@@ -24,7 +24,7 @@
 
 ---
 
-## 📱 Capturas
+## 📱 Nuestra APP:
 
 <table align="center">
   <tr>
