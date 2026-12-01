@@ -1,14 +1,3 @@
-<p align="center">
-  <img src="assets/portada.png" alt="ETSIIT Go · Tu guía por la ETSIIT" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Android-nativa-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
-  <img src="https://img.shields.io/badge/Java-8-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/API-24%2B-1d4ed8?style=for-the-badge" alt="API 24+">
-  <img src="https://img.shields.io/badge/Nearby-Connections-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Nearby">
-  <img src="https://img.shields.io/badge/NPI-UGR-b91c1c?style=for-the-badge" alt="NPI · UGR">
-</p>
 
 <h1 align="center">📍 ETSIIT Go</h1>
 
