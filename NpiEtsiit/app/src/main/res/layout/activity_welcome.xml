@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Primera pantalla de la app (estilo "Hola" del primer arranque de un móvil): saludo que cambia de idioma
+     y, debajo, la lista de idiomas. Al tocar uno se guarda y se pasa a crear el perfil. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/welcome_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingLeft="24dp"
+    android:paddingRight="24dp">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:id="@+id/welcome_greeting"
+        android:layout_width="match_parent"
+        android:layout_height="96dp"
+        android:gravity="center"
+        android:importantForAccessibility="no"
+        android:letterSpacing="-0.03"
+        android:singleLine="true"
+        android:textColor="@color/accent"
+        android:textSize="56sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/welcome_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:accessibilityHeading="true"
+        android:gravity="center"
+        android:text="@string/welcome_choose"
+        android:textColor="@color/text_secondary"
+        android:textSize="18sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:id="@+id/welcome_es"
+        android:layout_width="match_parent"
+        android:layout_height="68dp"
+        android:background="@drawable/bg_card"
+        android:clickable="true"
+        android:contentDescription="Español"
+        android:drawablePadding="12dp"
+        android:drawableRight="@drawable/ic_chevron_right"
+        android:focusable="true"
+        android:gravity="center_vertical"
+        android:paddingLeft="22dp"
+        android:paddingRight="18dp"
+        android:text="Español"
+        android:textColor="@color/text_primary"
+        android:textSize="21sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/welcome_en"
+        android:layout_width="match_parent"
+        android:layout_height="68dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_card"
+        android:clickable="true"
+        android:contentDescription="English"
+        android:drawablePadding="12dp"
+        android:drawableRight="@drawable/ic_chevron_right"
+        android:focusable="true"
+        android:gravity="center_vertical"
+        android:paddingLeft="22dp"
+        android:paddingRight="18dp"
+        android:text="English"
+        android:textColor="@color/text_primary"
+        android:textSize="21sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="28dp"
+        android:layout_marginTop="18dp"
+        android:gravity="center"
+        android:text="@string/welcome_later"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp" />
+</LinearLayout>

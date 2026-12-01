@@ -1,0 +1,120 @@
+# =====================================================================
+#  MAPA INTERIOR DE LA ETSIIT  (fotos = nodos, pasos = conexiones)
+#  Solo para el interior de la facultad. Las rutas de autobús / metro
+#  NO se tocan.
+# =====================================================================
+#
+#  IDEA
+#  - Cada FOTO es un NODO: un punto del edificio desde donde se ve esa foto.
+#  - Cada CONEXIÓN dice "desde este nodo se va a este otro" y es lo que se
+#    cuenta en el paso: se enseña la foto del nodo de ORIGEN, con el texto y
+#    la zona resaltada hacia donde hay que ir.
+#  - La app calcula sola el camino más corto entre dos nodos: desde "estás
+#    aquí" (el QR escaneado o la entrada) hasta el destino. Ya no hace falta
+#    escribir una ruta entera por cada aula: basta con conectar bien los nodos.
+#  - Variante "sin escaleras": las conexiones de tipo escalera se saltan; si
+#    no hay otro camino, la app avisa de que no hay ruta sin escaleras.
+#
+#  REGLAS DE ESCRITURA
+#  - Una línea por cosa. Las líneas que empiezan por # se ignoran.
+#  - Las fotos se escriben SIN ".jpg" (como en content.json).
+#  - Los ids de nodo: minúsculas, sin espacios ni acentos (hall_a, rellano_1).
+#
+#  CÓMO LO USAS TÚ (mínimo)
+#  Solo tienes que rellenar [NODOS], [CONEXIONES] (sin texto) y [DESTINOS].
+#  Los textos ES/EN y las zonas resaltadas los relleno yo mirando las fotos;
+#  luego puedes corregir lo que quieras en este mismo fichero.
+#
+
+# ---------------------------------------------------------------------
+[NODOS]
+#  id = foto | planta | nombre corto (es) [/ nombre corto (en)]
+# ---------------------------------------------------------------------
+# EJEMPLO (bórralo o cámbialo):
+fachada     = foto_fachada_principal | 0 | Entrada principal / Main entrance
+hall_b      = foto_hall_b            | 0 | Hall (edificio B) / Hall (building B)
+rellano_1   = foto_rellano_planta1   | 1 | Rellano de la planta 1 / Floor 1 landing
+
+# ---------------------------------------------------------------------
+[CONEXIONES]
+#  Forma mínima (la que escribes tú):
+#      origen -> destino              un solo sentido
+#      origen <-> destino             ida y vuelta (se crean dos conexiones)
+#      ...  [tipo]                    tipo opcional entre corchetes:
+#                                     andar (por defecto), escalera, ascensor, rampa
+#
+#  Forma completa (la que relleno yo; todo lo de la derecha es opcional):
+#      origen -> destino [tipo] | texto es | texto en | x,y,w,h
+#
+#      x,y,w,h = zona de la FOTO DE ORIGEN que se resalta (fracciones de 0 a 1:
+#                x e y = esquina superior izquierda, w = ancho, h = alto).
+#                Pon circulo:x,y,r  si prefieres un círculo.
+#      coste=N  (al final de la línea) = peso del tramo; por defecto 1.
+#                Súbelo si un tramo es largo para que la app prefiera otro.
+#
+#  Con "<->" el texto de la vuelta lo escribo yo aparte (la foto de origen es
+#  otra, así que el texto y la zona también cambian).
+# ---------------------------------------------------------------------
+# EJEMPLO:
+fachada   -> hall_b
+hall_b    -> rellano_1 [escalera] | Sube por la escalera de la derecha hasta la planta 1. | Go up the stairs on the right to floor 1. | 0.83,0.14,0.17,0.52
+hall_b    -> rellano_1 [ascensor] | Coge el ascensor, junto a la escalera, hasta la planta 1. | Take the elevator next to the stairs to floor 1. | 0.60,0.30,0.20,0.40
+rellano_1 -> hall_b    [escalera]
+
+# ---------------------------------------------------------------------
+[DESTINOS]
+#  id de lugar (el de content.json) = nodo donde "estás" al llegar.
+#  Sirve igual para el QR: escanear el QR de un lugar te sitúa en su nodo.
+#  Varios lugares pueden compartir nodo (p. ej. dos aulas en el mismo pasillo).
+# ---------------------------------------------------------------------
+# EJEMPLO:
+hall      = hall_b
+aula_1_1  = rellano_1
+
+# ---------------------------------------------------------------------
+[ENTRADAS]
+#  Dónde empieza la gente que viene de fuera. "fuera" es el nodo al que
+#  llegan las rutas de autobús / metro (su última foto es la fachada).
+# ---------------------------------------------------------------------
+fuera = fachada
+
+
+# =====================================================================
+#  CHULETA 1: LUGARES que ya existen en content.json (para [DESTINOS])
+# =====================================================================
+#  hall            planta 0   Hall
+#  cafeteria       planta -1  Cafetería
+#  comedor         planta -1  Comedor
+#  library         planta 1   Biblioteca
+#  secretaria      planta 0   Secretaría
+#  elevator        planta 0   Ascensor
+#  aula_1_1        planta 1   Aula 1.1
+#  aula_2_3        planta 2   Aula 2.3
+#  lab_3_4         planta 3   Laboratorio 3.4
+#  despacho_2_10   planta 2   Despacho 2.10
+#  despachos_3     planta 3   Despachos planta 3
+#  despachos_4     planta 4   Despachos planta 4
+#  despachos_5     planta 5   Despachos planta 5
+#  salon_grados    planta 0   Salón de Grados
+#  aulas_0         planta 0   Aulas planta 0 (Edificio B)
+#  patio           planta 0   Patio exterior
+#  entrada_a       planta 0   Entrada del Edificio A
+#  (si falta alguno, dímelo y lo añado a content.json)
+#
+# =====================================================================
+#  CHULETA 2: FOTOS interiores disponibles (para [NODOS])
+# =====================================================================
+#  foto_acceso_lateral          foto_biblioteca_barra
+#  foto_edificio_a_entrada2     foto_edificio_b_entrada
+#  foto_edificio_b_escalera     foto_edificio_b_hall
+#  foto_edificio_b_pasillo      foto_escalera_sotano
+#  foto_fachada_principal       foto_hall_a
+#  foto_hall_b                  foto_pasaje_azul
+#  foto_patio_exterior          foto_planta1_biblioteca
+#  foto_planta2_despachos       foto_planta3_despachos
+#  foto_planta4_despachos       foto_planta5_despachos
+#  foto_rampa_cubierta          foto_rellano_planta1
+#  foto_rellano_planta2         foto_rellano_planta3
+#  foto_salon_grados            foto_sotano_patio
+#  foto_taquillas_biblioteca
+#  (las fotos nuevas que añadas a res/drawable-nodpi también valen)

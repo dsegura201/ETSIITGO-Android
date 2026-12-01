@@ -1,0 +1,2561 @@
+{
+  "_readme": "Los despachos individuales de profesores son ficticios para la demostración; officeLabel muestra el número y office referencia la planta de destino. Datos de la aplicación; verificar la información pendiente (ver README.md). Coordenadas aproximadas: VERIFICAR en Google Maps. Asignaturas y horario: mención CSI (3º A/B y 4º) de Horarios_GII_26-27.pdf; días, horas y grupos son los del PDF. REFERENCIAS DE AULAS: 'room' usa solo las 3 aulas con fotos; el aula real del PDF está en 'pdfRoom' para sustituirla cuando haya fotos. RESTO DEL GII (1º a 4º, todas las menciones): asignaturas, profesores (guías docentes de grados.ugr.es/informatica, curso 2026/27; tutorías = las del 1er cuatrimestre) y horario de 'Horarios GII (26-27).pdf' de la ETSIIT; 'year' = curso; en esas clases 'room' es el lugar del mapa de la planta del aula real (aulas_0, aula_1_1, aula_2_3 o aula_3_4) y el aula real va en 'pdfRoom'. Prácticas cuyo grupo no aparece en la guía quedan sin profesor. 'term' = cuatrimestre. La teoría no tiene grupo (group vacío); 'track' = turno A/B de 3º CSI (no se muestra). Profesores reales de las fichas de la UGR (curso 2026/27, ugr.es/estudiantes/grados/grado-ingenieria-informatica): grupo de teoría y de prácticas por asignatura; tutorías = las del 1er cuatrimestre; los correos institucionales proceden de publicaciones de la UGR. Prácticas sin profesor asignado en la ficha (AA 4, MH 4-5, MAC 3-5) quedan sin profesor; B1..B2 = prácticas 4..5 (supuesto). 'officeLabel' = código del despacho cuando no está en el mapa. RUTAS: los pasos usan fotos reales de la ETSIIT (foto_*.jpg en res/drawable-nodpi, una por lugar y reutilizables entre rutas); las zonas resaltadas son fracciones 0-1 de la foto. Ruta de secretaría pendiente de fotografías reales. Rutas de fuera con fotos reales: walk_bus (parada línea 9), walk_n3 (parada N3) y walk_metro, todas hacia la ETSIIT (foto_a_etsiit_*); walk_leave_metro y walk_leave_bus (de la ETSIIT a la parada, foto_desde_etsiit_*) están cargadas pero aún sin entrada en el menú. Planta de la biblioteca (1) y de cafetería/comedor (-1) según las fotos.",
+  "building": {
+    "name": {
+      "es": "ETSIIT",
+      "en": "ETSIIT"
+    },
+    "lat": 37.197,
+    "lon": -3.6243,
+    "radiusMeters": 90
+  },
+  "floors": [
+    {
+      "id": -1,
+      "drawable": "floor_m1",
+      "name": {
+        "es": "Sótano",
+        "en": "Basement"
+      }
+    },
+    {
+      "id": 0,
+      "drawable": "floor_0",
+      "name": {
+        "es": "Planta baja",
+        "en": "Ground floor"
+      }
+    },
+    {
+      "id": 1,
+      "drawable": "floor_1",
+      "name": {
+        "es": "Primera planta",
+        "en": "First floor"
+      }
+    },
+    {
+      "id": 2,
+      "drawable": "floor_2",
+      "name": {
+        "es": "Segunda planta",
+        "en": "Second floor"
+      }
+    },
+    {
+      "id": 3,
+      "drawable": "floor_3",
+      "name": {
+        "es": "Tercera planta",
+        "en": "Third floor"
+      }
+    },
+    {
+      "id": 4,
+      "drawable": "floor_4",
+      "name": {
+        "es": "Cuarta planta",
+        "en": "Fourth floor"
+      }
+    },
+    {
+      "id": 5,
+      "drawable": "floor_5",
+      "name": {
+        "es": "Quinta planta",
+        "en": "Fifth floor"
+      }
+    }
+  ],
+  "places": [
+    {
+      "id": "hall",
+      "type": "place",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "entrada vestibulo lobby",
+      "name": {
+        "es": "Hall",
+        "en": "Main hall"
+      },
+      "info": {
+        "es": "Vestíbulo principal del edificio.",
+        "en": "Main lobby of the building."
+      }
+    },
+    {
+      "id": "cafeteria",
+      "type": "service",
+      "floor": -1,
+      "stepFree": true,
+      "keywords": "cafe comer bar",
+      "name": {
+        "es": "Cafetería",
+        "en": "Cafeteria"
+      },
+      "info": {
+        "es": "Cafetería de la facultad, en la planta -1 del Edificio A.",
+        "en": "The faculty cafeteria, on floor -1 of Building A."
+      }
+    },
+    {
+      "id": "comedor",
+      "type": "service",
+      "floor": -1,
+      "stepFree": true,
+      "keywords": "comida menu almuerzo",
+      "name": {
+        "es": "Comedor",
+        "en": "Dining hall"
+      },
+      "info": {
+        "es": "Comedor universitario, en la planta -1 del Edificio A.",
+        "en": "University dining hall, on floor -1 of Building A."
+      }
+    },
+    {
+      "id": "library",
+      "type": "service",
+      "floor": 1,
+      "stepFree": true,
+      "keywords": "libros estudiar",
+      "name": {
+        "es": "Biblioteca",
+        "en": "Library"
+      },
+      "info": {
+        "es": "Sala de estudio y préstamo de libros (Biblioteca y CRAI), en la planta 1 del Edificio A.",
+        "en": "Study room and book loans (Biblioteca y CRAI), on floor 1 of Building A."
+      }
+    },
+    {
+      "id": "secretaria",
+      "hidden": true,
+      "type": "service",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "matricula tramites certificados",
+      "name": {
+        "es": "Secretaría",
+        "en": "Administration office"
+      },
+      "info": {
+        "es": "Trámites administrativos de la facultad.",
+        "en": "Administrative procedures."
+      }
+    },
+    {
+      "id": "elevator",
+      "type": "place",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "ascensor lift accesible",
+      "name": {
+        "es": "Ascensor",
+        "en": "Elevator"
+      },
+      "info": {
+        "es": "Acceso adaptado a todas las plantas.",
+        "en": "Step-free access to all floors."
+      }
+    },
+    {
+      "id": "aula_1_1",
+      "type": "room",
+      "floor": 1,
+      "stepFree": true,
+      "keywords": "clase",
+      "name": {
+        "es": "Aula 1.1",
+        "en": "Classroom 1.1"
+      },
+      "info": {
+        "es": "Aula 1.1",
+        "en": "Classroom 1.1"
+      }
+    },
+    {
+      "id": "aula_2_3",
+      "type": "room",
+      "floor": 2,
+      "stepFree": true,
+      "keywords": "clase",
+      "name": {
+        "es": "Aula 2.3",
+        "en": "Classroom 2.3"
+      },
+      "info": {
+        "es": "Aula 2.3",
+        "en": "Classroom 2.3"
+      }
+    },
+    {
+      "id": "aula_3_4",
+      "type": "room",
+      "floor": 3,
+      "stepFree": true,
+      "keywords": "aula 3.4 clase",
+      "name": {
+        "es": "Aula 3.4",
+        "en": "Room 3.4"
+      },
+      "info": {
+        "es": "Aula 3.4",
+        "en": "Room 3.4"
+      }
+    },
+    {
+      "id": "despacho_2_10",
+      "hidden": true,
+      "type": "office",
+      "floor": 2,
+      "stepFree": true,
+      "keywords": "profesor tutoria",
+      "name": {
+        "es": "Despacho 2.10",
+        "en": "Office 2.10"
+      },
+      "info": {
+        "es": "Despacho 2.10",
+        "en": "Office 2.10"
+      }
+    },
+    {
+      "id": "despachos_2",
+      "type": "office",
+      "floor": 2,
+      "stepFree": true,
+      "keywords": "despachos profesores tutorias departamentos",
+      "name": {
+        "es": "Despachos planta 2",
+        "en": "Offices, floor 2"
+      },
+      "info": {
+        "es": "Despachos del pasillo de la planta 2.",
+        "en": "Offices along the floor 2 corridor."
+      }
+    },
+    {
+      "id": "despachos_3",
+      "type": "office",
+      "floor": 3,
+      "stepFree": true,
+      "keywords": "despachos profesores tutorias departamentos analisis economia estadistica lsi matematica aplicada organizacion empresas",
+      "name": {
+        "es": "Despachos planta 3",
+        "en": "Offices, floor 3"
+      },
+      "info": {
+        "es": "Departamentos: Análisis Matemático, Economía Financiera y Contabilidad, Estadística e I.O., Lenguajes y Sistemas Informáticos, Matemática Aplicada, Organización de Empresas.",
+        "en": "Departments: Mathematical Analysis, Financial Economics and Accounting, Statistics and O.R., Languages and Computer Systems, Applied Mathematics, Business Organisation."
+      }
+    },
+    {
+      "id": "despachos_4",
+      "type": "office",
+      "floor": 4,
+      "stepFree": true,
+      "keywords": "despachos profesores tutorias departamento ciencias computacion inteligencia artificial ccia",
+      "name": {
+        "es": "Despachos planta 4",
+        "en": "Offices, floor 4"
+      },
+      "info": {
+        "es": "Departamento de Ciencias de la Computación e Inteligencia Artificial.",
+        "en": "Department of Computer Science and Artificial Intelligence."
+      }
+    },
+    {
+      "id": "despachos_5",
+      "hidden": true,
+      "type": "office",
+      "floor": 5,
+      "stepFree": true,
+      "keywords": "despachos profesores tutorias sala multiusos teoria senal",
+      "name": {
+        "es": "Despachos planta 5",
+        "en": "Offices, floor 5"
+      },
+      "info": {
+        "es": "Despachos del pasillo de la planta 5 y Sala Multiusos.",
+        "en": "Offices along the floor 5 corridor and the multipurpose room."
+      }
+    },
+    {
+      "id": "salon_grados",
+      "type": "place",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "salon grados juntas reuniones actos",
+      "name": {
+        "es": "Salón de Grados",
+        "en": "Graduation Hall"
+      },
+      "info": {
+        "es": "Sala de Juntas, Salón de Grados y Sala de Reuniones, en el hall de la planta baja.",
+        "en": "Board room, Graduation Hall and meeting room, in the ground-floor hall."
+      }
+    },
+    {
+      "id": "aulas_0",
+      "hidden": true,
+      "type": "room",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "aulas clase edificio b 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 conserjeria",
+      "name": {
+        "es": "Aulas planta 0 (Edificio B)",
+        "en": "Classrooms floor 0 (Building B)"
+      },
+      "info": {
+        "es": "Aulas 0.1 a 0.8 del Edificio B (Aulas). La conserjería está en el mismo pasillo.",
+        "en": "Classrooms 0.1 to 0.8 in Building B (Classrooms). The porter's office is in the same corridor."
+      }
+    },
+    {
+      "id": "patio",
+      "hidden": true,
+      "type": "place",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "patio exterior ping pong mesa descanso",
+      "name": {
+        "es": "Patio exterior",
+        "en": "Outdoor courtyard"
+      },
+      "info": {
+        "es": "Patio entre los edificios, con mesa de ping-pong. Ruta por confirmar.",
+        "en": "Courtyard between the buildings, with a table-tennis table. Route to be confirmed."
+      }
+    },
+    {
+      "id": "entrada_a",
+      "hidden": true,
+      "type": "place",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "entrada edificio a administracion biblioteca departamentos puerta",
+      "name": {
+        "es": "Entrada del Edificio A",
+        "en": "Building A entrance"
+      },
+      "info": {
+        "es": "Segunda entrada: «Administración, Biblioteca y Departamentos». Por confirmar.",
+        "en": "Second entrance: «Administración, Biblioteca y Departamentos». To be confirmed."
+      }
+    },
+    {
+      "id": "wc_hall",
+      "type": "service",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "servicios baños aseos wc lavabo",
+      "name": {
+        "es": "Servicios (baños)",
+        "en": "Restrooms"
+      },
+      "info": {
+        "es": "Baños del edificio principal, junto al hall.",
+        "en": "Restrooms of the main building, next to the hall."
+      }
+    },
+    {
+      "id": "delegacion",
+      "type": "place",
+      "floor": 4,
+      "stepFree": true,
+      "keywords": "delegacion alumnos estudiantes edificio b ultima planta",
+      "name": {
+        "es": "Delegación de estudiantes",
+        "en": "Student council office"
+      },
+      "info": {
+        "es": "En la última planta del Edificio B.",
+        "en": "On the top floor of Building B."
+      }
+    },
+    {
+      "id": "salida",
+      "type": "place",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "salida exterior fuera calle puerta",
+      "name": {
+        "es": "Salida del edificio",
+        "en": "Building exit"
+      },
+      "info": {
+        "es": "Puerta principal, para salir de la facultad.",
+        "en": "Main door, to leave the faculty."
+      }
+    },
+    {
+      "id": "ascensor_b",
+      "type": "place",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "ascensor elevador edificio b aulas",
+      "name": {
+        "es": "Ascensor del Edificio B",
+        "en": "Building B elevator"
+      },
+      "info": {
+        "es": "Ascensor del Edificio B, junto a la entrada de las aulas.",
+        "en": "Building B elevator, next to the classroom entrance."
+      }
+    },
+    {
+      "id": "aula_0_1",
+      "type": "room",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "aula 0.1 clase",
+      "name": {
+        "es": "Aula 0.1",
+        "en": "Room 0.1"
+      },
+      "info": {
+        "es": "Aula 0.1",
+        "en": "Room 0.1"
+      }
+    },
+    {
+      "id": "aula_0_2",
+      "type": "room",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "aula 0.2 clase",
+      "name": {
+        "es": "Aula 0.2",
+        "en": "Room 0.2"
+      },
+      "info": {
+        "es": "Aula 0.2",
+        "en": "Room 0.2"
+      }
+    },
+    {
+      "id": "aula_0_3",
+      "type": "room",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "aula 0.3 clase",
+      "name": {
+        "es": "Aula 0.3",
+        "en": "Room 0.3"
+      },
+      "info": {
+        "es": "Aula 0.3",
+        "en": "Room 0.3"
+      }
+    },
+    {
+      "id": "aula_0_4",
+      "type": "room",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "aula 0.4 clase",
+      "name": {
+        "es": "Aula 0.4",
+        "en": "Room 0.4"
+      },
+      "info": {
+        "es": "Aula 0.4",
+        "en": "Room 0.4"
+      }
+    },
+    {
+      "id": "aula_0_5",
+      "type": "room",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "aula 0.5 clase",
+      "name": {
+        "es": "Aula 0.5",
+        "en": "Room 0.5"
+      },
+      "info": {
+        "es": "Aula 0.5",
+        "en": "Room 0.5"
+      }
+    },
+    {
+      "id": "aula_0_6",
+      "type": "room",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "aula 0.6 clase",
+      "name": {
+        "es": "Aula 0.6",
+        "en": "Room 0.6"
+      },
+      "info": {
+        "es": "Aula 0.6",
+        "en": "Room 0.6"
+      }
+    },
+    {
+      "id": "aula_0_7",
+      "type": "room",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "aula 0.7 clase",
+      "name": {
+        "es": "Aula 0.7",
+        "en": "Room 0.7"
+      },
+      "info": {
+        "es": "Aula 0.7",
+        "en": "Room 0.7"
+      }
+    },
+    {
+      "id": "aula_0_8",
+      "type": "room",
+      "floor": 0,
+      "stepFree": true,
+      "keywords": "aula 0.8 clase",
+      "name": {
+        "es": "Aula 0.8",
+        "en": "Room 0.8"
+      },
+      "info": {
+        "es": "Aula 0.8",
+        "en": "Room 0.8"
+      }
+    },
+    {
+      "id": "aula_1_2",
+      "type": "room",
+      "floor": 1,
+      "stepFree": true,
+      "keywords": "aula 1.2 clase",
+      "name": {
+        "es": "Aula 1.2",
+        "en": "Room 1.2"
+      },
+      "info": {
+        "es": "Aula 1.2",
+        "en": "Room 1.2"
+      }
+    },
+    {
+      "id": "aula_1_3",
+      "type": "room",
+      "floor": 1,
+      "stepFree": true,
+      "keywords": "aula 1.3 clase",
+      "name": {
+        "es": "Aula 1.3",
+        "en": "Room 1.3"
+      },
+      "info": {
+        "es": "Aula 1.3",
+        "en": "Room 1.3"
+      }
+    },
+    {
+      "id": "aula_1_4",
+      "type": "room",
+      "floor": 1,
+      "stepFree": true,
+      "keywords": "aula 1.4 clase",
+      "name": {
+        "es": "Aula 1.4",
+        "en": "Room 1.4"
+      },
+      "info": {
+        "es": "Aula 1.4",
+        "en": "Room 1.4"
+      }
+    },
+    {
+      "id": "aula_1_5",
+      "type": "room",
+      "floor": 1,
+      "stepFree": true,
+      "keywords": "aula 1.5 clase",
+      "name": {
+        "es": "Aula 1.5",
+        "en": "Room 1.5"
+      },
+      "info": {
+        "es": "Aula 1.5",
+        "en": "Room 1.5"
+      }
+    },
+    {
+      "id": "aula_1_6",
+      "type": "room",
+      "floor": 1,
+      "stepFree": true,
+      "keywords": "aula 1.6 clase",
+      "name": {
+        "es": "Aula 1.6",
+        "en": "Room 1.6"
+      },
+      "info": {
+        "es": "Aula 1.6",
+        "en": "Room 1.6"
+      }
+    },
+    {
+      "id": "aula_1_7",
+      "type": "room",
+      "floor": 1,
+      "stepFree": true,
+      "keywords": "aula 1.7 clase",
+      "name": {
+        "es": "Aula 1.7",
+        "en": "Room 1.7"
+      },
+      "info": {
+        "es": "Aula 1.7",
+        "en": "Room 1.7"
+      }
+    },
+    {
+      "id": "aula_1_8",
+      "type": "room",
+      "floor": 1,
+      "stepFree": true,
+      "keywords": "aula 1.8 clase",
+      "name": {
+        "es": "Aula 1.8",
+        "en": "Room 1.8"
+      },
+      "info": {
+        "es": "Aula 1.8",
+        "en": "Room 1.8"
+      }
+    },
+    {
+      "id": "aula_2_1",
+      "type": "room",
+      "floor": 2,
+      "stepFree": true,
+      "keywords": "aula 2.1 clase",
+      "name": {
+        "es": "Aula 2.1",
+        "en": "Room 2.1"
+      },
+      "info": {
+        "es": "Aula 2.1",
+        "en": "Room 2.1"
+      }
+    },
+    {
+      "id": "aula_2_2",
+      "type": "room",
+      "floor": 2,
+      "stepFree": true,
+      "keywords": "aula 2.2 clase",
+      "name": {
+        "es": "Aula 2.2",
+        "en": "Room 2.2"
+      },
+      "info": {
+        "es": "Aula 2.2",
+        "en": "Room 2.2"
+      }
+    },
+    {
+      "id": "aula_2_4",
+      "type": "room",
+      "floor": 2,
+      "stepFree": true,
+      "keywords": "aula 2.4 clase",
+      "name": {
+        "es": "Aula 2.4",
+        "en": "Room 2.4"
+      },
+      "info": {
+        "es": "Aula 2.4",
+        "en": "Room 2.4"
+      }
+    },
+    {
+      "id": "aula_2_5",
+      "type": "room",
+      "floor": 2,
+      "stepFree": true,
+      "keywords": "aula 2.5 clase",
+      "name": {
+        "es": "Aula 2.5",
+        "en": "Room 2.5"
+      },
+      "info": {
+        "es": "Aula 2.5",
+        "en": "Room 2.5"
+      }
+    },
+    {
+      "id": "aula_2_6",
+      "type": "room",
+      "floor": 2,
+      "stepFree": true,
+      "keywords": "aula 2.6 clase",
+      "name": {
+        "es": "Aula 2.6",
+        "en": "Room 2.6"
+      },
+      "info": {
+        "es": "Aula 2.6",
+        "en": "Room 2.6"
+      }
+    },
+    {
+      "id": "aula_2_7",
+      "type": "room",
+      "floor": 2,
+      "stepFree": true,
+      "keywords": "aula 2.7 clase",
+      "name": {
+        "es": "Aula 2.7",
+        "en": "Room 2.7"
+      },
+      "info": {
+        "es": "Aula 2.7",
+        "en": "Room 2.7"
+      }
+    },
+    {
+      "id": "aula_2_8",
+      "type": "room",
+      "floor": 2,
+      "stepFree": true,
+      "keywords": "aula 2.8 clase",
+      "name": {
+        "es": "Aula 2.8",
+        "en": "Room 2.8"
+      },
+      "info": {
+        "es": "Aula 2.8",
+        "en": "Room 2.8"
+      }
+    },
+    {
+      "id": "aula_2_9",
+      "type": "room",
+      "floor": 2,
+      "stepFree": true,
+      "keywords": "aula 2.9 clase",
+      "name": {
+        "es": "Aula 2.9",
+        "en": "Room 2.9"
+      },
+      "info": {
+        "es": "Aula 2.9",
+        "en": "Room 2.9"
+      }
+    },
+    {
+      "id": "aula_2_10",
+      "type": "room",
+      "floor": 2,
+      "stepFree": true,
+      "keywords": "aula 2.10 clase",
+      "name": {
+        "es": "Aula 2.10",
+        "en": "Room 2.10"
+      },
+      "info": {
+        "es": "Aula 2.10",
+        "en": "Room 2.10"
+      }
+    },
+    {
+      "id": "aula_3_1",
+      "type": "room",
+      "floor": 3,
+      "stepFree": true,
+      "keywords": "aula 3.1 clase",
+      "name": {
+        "es": "Aula 3.1",
+        "en": "Room 3.1"
+      },
+      "info": {
+        "es": "Aula 3.1",
+        "en": "Room 3.1"
+      }
+    },
+    {
+      "id": "aula_3_2",
+      "type": "room",
+      "floor": 3,
+      "stepFree": true,
+      "keywords": "aula 3.2 clase",
+      "name": {
+        "es": "Aula 3.2",
+        "en": "Room 3.2"
+      },
+      "info": {
+        "es": "Aula 3.2",
+        "en": "Room 3.2"
+      }
+    },
+    {
+      "id": "aula_3_3",
+      "type": "room",
+      "floor": 3,
+      "stepFree": true,
+      "keywords": "aula 3.3 clase",
+      "name": {
+        "es": "Aula 3.3",
+        "en": "Room 3.3"
+      },
+      "info": {
+        "es": "Aula 3.3",
+        "en": "Room 3.3"
+      }
+    },
+    {
+      "id": "aula_3_5",
+      "type": "room",
+      "floor": 3,
+      "stepFree": true,
+      "keywords": "aula 3.5 clase",
+      "name": {
+        "es": "Aula 3.5",
+        "en": "Room 3.5"
+      },
+      "info": {
+        "es": "Aula 3.5",
+        "en": "Room 3.5"
+      }
+    },
+    {
+      "id": "aula_3_6",
+      "type": "room",
+      "floor": 3,
+      "stepFree": true,
+      "keywords": "aula 3.6 clase",
+      "name": {
+        "es": "Aula 3.6",
+        "en": "Room 3.6"
+      },
+      "info": {
+        "es": "Aula 3.6",
+        "en": "Room 3.6"
+      }
+    },
+    {
+      "id": "aula_3_7",
+      "type": "room",
+      "floor": 3,
+      "stepFree": true,
+      "keywords": "aula 3.7 clase",
+      "name": {
+        "es": "Aula 3.7",
+        "en": "Room 3.7"
+      },
+      "info": {
+        "es": "Aula 3.7",
+        "en": "Room 3.7"
+      }
+    },
+    {
+      "id": "aula_3_8",
+      "type": "room",
+      "floor": 3,
+      "stepFree": true,
+      "keywords": "aula 3.8 clase",
+      "name": {
+        "es": "Aula 3.8",
+        "en": "Room 3.8"
+      },
+      "info": {
+        "es": "Aula 3.8",
+        "en": "Room 3.8"
+      }
+    },
+    {
+      "id": "aula_3_9",
+      "type": "room",
+      "floor": 3,
+      "stepFree": true,
+      "keywords": "aula 3.9 clase",
+      "name": {
+        "es": "Aula 3.9",
+        "en": "Room 3.9"
+      },
+      "info": {
+        "es": "Aula 3.9",
+        "en": "Room 3.9"
+      }
+    },
+    {
+      "id": "aula_3_10",
+      "type": "room",
+      "floor": 3,
+      "stepFree": true,
+      "keywords": "aula 3.10 clase",
+      "name": {
+        "es": "Aula 3.10",
+        "en": "Room 3.10"
+      },
+      "info": {
+        "es": "Aula 3.10",
+        "en": "Room 3.10"
+      }
+    },
+    {
+      "id": "aula_3_11",
+      "type": "room",
+      "floor": 3,
+      "stepFree": true,
+      "keywords": "aula 3.11 clase",
+      "name": {
+        "es": "Aula 3.11",
+        "en": "Room 3.11"
+      },
+      "info": {
+        "es": "Aula 3.11",
+        "en": "Room 3.11"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "walk_bus",
+      "title": {
+        "es": "Desde la parada del autobús (línea 9)",
+        "en": "From the bus stop (line 9)"
+      },
+      "steps": [
+        {
+          "text": {
+            "es": "Bájate en la parada nº 166 de la línea 9 y sigue la acera junto al edificio de ladrillo.",
+            "en": "Get off at stop no. 166 of line 9 and follow the pavement along the brick building."
+          },
+          "photo": "foto_a_etsiit_bus9_01"
+        },
+        {
+          "text": {
+            "es": "Sigue la acera junto al edificio de ladrillo hasta el arco de la esquina.",
+            "en": "Follow the pavement along the brick building to the arch at the corner."
+          },
+          "photo": "foto_a_etsiit_bus9_02"
+        },
+        {
+          "text": {
+            "es": "Llegas al arco de ladrillo del parque Almunia de Aynadamar, con la verja abierta: entra al parque.",
+            "en": "You reach the brick arch of the Almunia de Aynadamar park, with the gate open: go into the park."
+          },
+          "photo": "foto_a_etsiit_bus9_03"
+        },
+        {
+          "text": {
+            "es": "Sigue el camino ancho del parque, siempre recto.",
+            "en": "Follow the wide park path, always straight on."
+          },
+          "photo": "foto_a_etsiit_bus9_04"
+        },
+        {
+          "text": {
+            "es": "Al fondo del camino hay una verja con la puerta abierta: sal a la calle por ella.",
+            "en": "At the end of the path there is a fence with an open gate: go out to the street through it."
+          },
+          "photo": "foto_a_etsiit_bus9_05"
+        },
+        {
+          "text": {
+            "es": "Continúa por la acera de la avenida de las palmeras, junto a la valla.",
+            "en": "Keep going along the pavement of the palm-lined avenue, next to the fence."
+          },
+          "photo": "foto_a_etsiit_bus9_06"
+        },
+        {
+          "text": {
+            "es": "Sigue la acera con la carretera a tu izquierda y la valla a tu derecha.",
+            "en": "Follow the pavement with the road on your left and the fence on your right."
+          },
+          "photo": "foto_a_etsiit_bus9_07"
+        },
+        {
+          "text": {
+            "es": "Cruza por el paso de peatones.",
+            "en": "Cross at the pedestrian crossing."
+          },
+          "photo": "foto_a_etsiit_bus9_08"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera, con la verja a tu izquierda y la calle a tu derecha.",
+            "en": "Keep straight along the pavement, with the railing on your left and the street on your right."
+          },
+          "photo": "foto_a_etsiit_bus9_09"
+        },
+        {
+          "text": {
+            "es": "Pasa junto a la pared blanca de la verja y sigue recto por la acera.",
+            "en": "Walk past the white wall of the railing and keep straight along the pavement."
+          },
+          "photo": "foto_a_etsiit_bus9_10"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera, con la verja a tu izquierda y la fila de palmeras al fondo.",
+            "en": "Keep straight along the pavement, with the railing on your left and the row of palm trees ahead."
+          },
+          "photo": "foto_a_etsiit_bus9_11"
+        },
+        {
+          "text": {
+            "es": "Cruza el siguiente paso de peatones.",
+            "en": "Cross the next pedestrian crossing."
+          },
+          "photo": "foto_a_etsiit_bus9_12"
+        },
+        {
+          "text": {
+            "es": "Sigue por la acera, que gira suavemente a la derecha junto al seto.",
+            "en": "Follow the pavement, which bends gently to the right next to the hedge."
+          },
+          "photo": "foto_a_etsiit_bus9_13"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera, con la verja a tu izquierda.",
+            "en": "Keep straight along the pavement, with the gate on your left."
+          },
+          "photo": "foto_a_etsiit_bus9_14"
+        },
+        {
+          "text": {
+            "es": "Al fondo ya se ve la ETSIIT, el edificio azul y blanco.",
+            "en": "You can already see ETSIIT in the distance, the blue and white building."
+          },
+          "photo": "foto_a_etsiit_bus9_15"
+        },
+        {
+          "text": {
+            "es": "Cruza por el paso de peatones hacia la ETSIIT.",
+            "en": "Cross at the pedestrian crossing towards ETSIIT."
+          },
+          "photo": "foto_a_etsiit_bus9_16"
+        },
+        {
+          "text": {
+            "es": "Has llegado al edificio de la ETSIIT: fachada de azulejos azules con el escudo de la UGR.",
+            "en": "You have reached the ETSIIT building: blue-tiled facade with the UGR crest."
+          },
+          "photo": "foto_a_etsiit_bus9_17"
+        },
+        {
+          "text": {
+            "es": "Esta es la entrada principal de la ETSIIT: entra por la puerta, bajo el rótulo de la Escuela.",
+            "en": "This is the main entrance of ETSIIT: go in through the door, under the School's sign."
+          },
+          "photo": "foto_fachada_principal"
+        }
+      ]
+    },
+    {
+      "id": "walk_metro",
+      "title": {
+        "es": "Desde la parada de metro",
+        "en": "From the metro stop"
+      },
+      "steps": [
+        {
+          "text": {
+            "es": "Sal del andén de la parada de metro «Cerrillo de Maracena» y sigue el camino hacia el edificio de color óxido.",
+            "en": "Leave the platform of the \"Cerrillo de Maracena\" metro stop and follow the path towards the rust-coloured building."
+          },
+          "photo": "foto_a_etsiit_metro_01"
+        },
+        {
+          "text": {
+            "es": "Pasa junto al edificio de color óxido y sigue por el paseo de losetas grises.",
+            "en": "Walk past the rust-coloured building and follow the grey-tiled promenade."
+          },
+          "photo": "foto_a_etsiit_metro_02"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera, con el seto a tu derecha y la carretera a tu izquierda.",
+            "en": "Keep straight along the pavement, with the hedge on your right and the road on your left."
+          },
+          "photo": "foto_a_etsiit_metro_03"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por el paseo, con el seto a tu derecha.",
+            "en": "Keep straight along the promenade, with the hedge on your right."
+          },
+          "photo": "foto_a_etsiit_metro_04"
+        },
+        {
+          "text": {
+            "es": "El paseo gira suavemente a la derecha siguiendo el seto: continúa por él.",
+            "en": "The promenade curves gently to the right along the hedge: keep following it."
+          },
+          "photo": "foto_a_etsiit_metro_05"
+        },
+        {
+          "text": {
+            "es": "Deja a tu izquierda el paso de peatones (no lo cruces) y sigue por la acera junto al seto.",
+            "en": "Leave the pedestrian crossing on your left (do not cross) and keep along the pavement next to the hedge."
+          },
+          "photo": "foto_a_etsiit_metro_06"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera, con el seto a tu derecha y árboles a lo largo del camino.",
+            "en": "Keep straight along the pavement, with the hedge on your right and trees along the way."
+          },
+          "photo": "foto_a_etsiit_metro_07"
+        },
+        {
+          "text": {
+            "es": "Continúa recto por la acera; los bolardos de hierro quedan a tu derecha.",
+            "en": "Keep going straight along the pavement; the iron bollards stay on your right."
+          },
+          "photo": "foto_a_etsiit_metro_08"
+        },
+        {
+          "text": {
+            "es": "Pasa junto a la señal azul de «seguir recto» y continúa por la acera.",
+            "en": "Walk past the blue \"straight ahead\" sign and keep along the pavement."
+          },
+          "photo": "foto_a_etsiit_metro_09"
+        },
+        {
+          "text": {
+            "es": "Continúa por la acera junto al seto; hay coches aparcados a tu izquierda.",
+            "en": "Keep along the pavement next to the hedge; there are parked cars on your left."
+          },
+          "photo": "foto_a_etsiit_metro_10"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera bajo los árboles, con el seto a tu derecha.",
+            "en": "Keep straight along the pavement under the trees, with the hedge on your right."
+          },
+          "photo": "foto_a_etsiit_metro_11"
+        },
+        {
+          "text": {
+            "es": "Continúa por la acera, entre el seto y los coches aparcados.",
+            "en": "Keep going along the pavement, between the hedge and the parked cars."
+          },
+          "photo": "foto_a_etsiit_metro_12"
+        },
+        {
+          "text": {
+            "es": "Deja a tu izquierda el paso de peatones (no lo cruces) y sigue recto por la acera.",
+            "en": "Leave the pedestrian crossing on your left (do not cross) and keep straight along the pavement."
+          },
+          "photo": "foto_a_etsiit_metro_13"
+        },
+        {
+          "text": {
+            "es": "La acera gira a la izquierda siguiendo la carretera; continúa por ella, con el seto a tu derecha.",
+            "en": "The pavement bends left following the road; keep along it, with the hedge on your right."
+          },
+          "photo": "foto_a_etsiit_metro_14"
+        },
+        {
+          "text": {
+            "es": "Sigue la acera junto a la valla verde. La carretera queda a tu izquierda.",
+            "en": "Follow the pavement along the green fence. The road stays on your left."
+          },
+          "photo": "foto_a_etsiit_metro_15"
+        },
+        {
+          "text": {
+            "es": "Llegas a un paso de peatones: cruza cuando el semáforo esté en verde.",
+            "en": "You reach a pedestrian crossing: cross when the light is green."
+          },
+          "photo": "foto_a_etsiit_metro_16"
+        },
+        {
+          "text": {
+            "es": "Ya has cruzado: sigue recto por la acera, con la carretera a tu izquierda.",
+            "en": "You have crossed: keep straight along the pavement, with the road on your left."
+          },
+          "photo": "foto_a_etsiit_metro_17"
+        },
+        {
+          "text": {
+            "es": "En la esquina hay vallas amarillas de obra: bordéalas con cuidado.",
+            "en": "There are yellow roadwork barriers at the corner: go around them carefully."
+          },
+          "photo": "foto_a_etsiit_metro_18"
+        },
+        {
+          "text": {
+            "es": "Llegas a la rotonda de la Plaza de Europa: deja a tu izquierda la señal de «ceda el paso» y sigue por la acera, junto a la tienda de fotos de carnet.",
+            "en": "You reach the Plaza de Europa roundabout: leave the \"give way\" sign on your left and keep along the pavement, past the passport-photo shop."
+          },
+          "photo": "foto_a_etsiit_metro_19"
+        },
+        {
+          "text": {
+            "es": "Pasa la rotonda de la Plaza de Europa y entra en la calle Periodista Eugenio Selles; en la esquina está el comercio del rótulo verde.",
+            "en": "Go past the Plaza de Europa roundabout and into Calle Periodista Eugenio Selles; the shop with the green sign is on the corner."
+          },
+          "photo": "foto_a_etsiit_metro_20"
+        },
+        {
+          "text": {
+            "es": "Sigue por la acera frente a los escaparates de la tienda; los coches aparcan a tu izquierda.",
+            "en": "Keep along the pavement past the shop windows; cars are parked on your left."
+          },
+          "photo": "foto_a_etsiit_metro_21"
+        },
+        {
+          "text": {
+            "es": "Sigue por la calle Periodista Eugenio Selles, la de las palmeras, con los edificios a tu derecha.",
+            "en": "Keep along Calle Periodista Eugenio Selles, the street with palm trees, with the buildings on your right."
+          },
+          "photo": "foto_a_etsiit_metro_22"
+        },
+        {
+          "text": {
+            "es": "Cuando veas la señal de paso de peatones, sigue recto por la acera hasta el final de la calle.",
+            "en": "When you see the pedestrian crossing sign, keep straight along the pavement to the end of the street."
+          },
+          "photo": "foto_a_etsiit_metro_23"
+        },
+        {
+          "text": {
+            "es": "Llegas a una esquina con una valla metálica de obra al fondo: cruza la calle y sigue la acera pegada a la valla.",
+            "en": "You reach a corner with a metal roadwork fence ahead: cross the street and follow the pavement next to the fence."
+          },
+          "photo": "foto_a_etsiit_metro_24"
+        },
+        {
+          "text": {
+            "es": "Sigue la acera junto a la valla metálica de la obra.",
+            "en": "Follow the pavement along the metal roadwork fence."
+          },
+          "photo": "foto_a_etsiit_metro_25"
+        },
+        {
+          "text": {
+            "es": "Pasa junto a las señales de rotonda y de 30 km/h y junto a los contenedores; sigue pegado a la valla.",
+            "en": "Walk past the roundabout and 30 km/h signs and the bins; stay close to the fence."
+          },
+          "photo": "foto_a_etsiit_metro_26"
+        },
+        {
+          "text": {
+            "es": "Llegas a la plaza de las palmeras, junto al cartel rojo de las obras de la ETSIIT. Sigue recto por la acera.",
+            "en": "You reach the palm-tree square, next to the red ETSIIT works notice. Keep straight along the pavement."
+          },
+          "photo": "foto_a_etsiit_metro_27"
+        },
+        {
+          "text": {
+            "es": "En la rotonda toma la primera salida: la ETSIIT queda a tu derecha, el edificio blanco con ventanas naranjas.",
+            "en": "At the roundabout take the first exit: ETSIIT is on your right, the white building with orange windows."
+          },
+          "photo": "foto_a_etsiit_metro_28"
+        },
+        {
+          "text": {
+            "es": "Esta es la entrada principal de la ETSIIT: entra por la puerta, bajo el rótulo de la Escuela.",
+            "en": "This is the main entrance of ETSIIT: go in through the door, under the School's sign."
+          },
+          "photo": "foto_fachada_principal"
+        }
+      ]
+    },
+    {
+      "id": "walk_n3",
+      "title": {
+        "es": "Desde la parada del autobús N3",
+        "en": "From the N3 bus stop"
+      },
+      "steps": [
+        {
+          "text": {
+            "es": "Bájate en la parada «Plaza Europa» de la línea N3 (marquesina, nº 399) y sigue la acera junto a la valla.",
+            "en": "Get off at the N3 \"Plaza Europa\" stop (shelter, no. 399) and follow the pavement along the fence."
+          },
+          "photo": "foto_a_etsiit_n3_01"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera, con la carretera a tu izquierda.",
+            "en": "Keep straight along the pavement, with the road on your left."
+          },
+          "photo": "foto_a_etsiit_n3_02"
+        },
+        {
+          "text": {
+            "es": "Llegas a un paso de peatones: cruza cuando el semáforo esté en verde.",
+            "en": "You reach a pedestrian crossing: cross when the light is green."
+          },
+          "photo": "foto_a_etsiit_n3_03"
+        },
+        {
+          "text": {
+            "es": "En la esquina hay vallas amarillas de obra: bordéalas con cuidado.",
+            "en": "There are yellow roadwork barriers at the corner: go around them carefully."
+          },
+          "photo": "foto_a_etsiit_n3_04"
+        },
+        {
+          "text": {
+            "es": "Llegas a la rotonda de la Plaza de Europa: deja a tu izquierda la señal de «ceda el paso» y sigue por la acera, junto a la tienda de fotos de carnet.",
+            "en": "You reach the Plaza de Europa roundabout: leave the \"give way\" sign on your left and keep along the pavement, past the passport-photo shop."
+          },
+          "photo": "foto_a_etsiit_n3_05"
+        },
+        {
+          "text": {
+            "es": "Pasa la rotonda de la Plaza de Europa y entra en la calle Periodista Eugenio Selles; en la esquina está el comercio del rótulo verde.",
+            "en": "Go past the Plaza de Europa roundabout and into Calle Periodista Eugenio Selles; the shop with the green sign is on the corner."
+          },
+          "photo": "foto_a_etsiit_n3_06"
+        },
+        {
+          "text": {
+            "es": "Sigue por la acera frente a los escaparates de la tienda; los coches aparcan a tu izquierda.",
+            "en": "Keep along the pavement past the shop windows; cars are parked on your left."
+          },
+          "photo": "foto_a_etsiit_n3_07"
+        },
+        {
+          "text": {
+            "es": "Sigue por la calle Periodista Eugenio Selles, la de las palmeras, con los edificios a tu derecha.",
+            "en": "Keep along Calle Periodista Eugenio Selles, the street with palm trees, with the buildings on your right."
+          },
+          "photo": "foto_a_etsiit_n3_08"
+        },
+        {
+          "text": {
+            "es": "Cuando veas la señal de paso de peatones, sigue recto por la acera hasta el final de la calle.",
+            "en": "When you see the pedestrian crossing sign, keep straight along the pavement to the end of the street."
+          },
+          "photo": "foto_a_etsiit_n3_09"
+        },
+        {
+          "text": {
+            "es": "Llegas a una esquina con una valla metálica de obra al fondo: cruza la calle y sigue la acera pegada a la valla.",
+            "en": "You reach a corner with a metal roadwork fence ahead: cross the street and follow the pavement next to the fence."
+          },
+          "photo": "foto_a_etsiit_n3_10"
+        },
+        {
+          "text": {
+            "es": "Sigue la acera junto a la valla metálica de la obra.",
+            "en": "Follow the pavement along the metal roadwork fence."
+          },
+          "photo": "foto_a_etsiit_n3_11"
+        },
+        {
+          "text": {
+            "es": "Pasa junto a las señales de rotonda y de 30 km/h y junto a los contenedores; sigue pegado a la valla.",
+            "en": "Walk past the roundabout and 30 km/h signs and the bins; stay close to the fence."
+          },
+          "photo": "foto_a_etsiit_n3_12"
+        },
+        {
+          "text": {
+            "es": "Llegas a la plaza de las palmeras, junto al cartel rojo de las obras de la ETSIIT. Sigue recto por la acera.",
+            "en": "You reach the palm-tree square, next to the red ETSIIT works notice. Keep straight along the pavement."
+          },
+          "photo": "foto_a_etsiit_n3_13"
+        },
+        {
+          "text": {
+            "es": "En la rotonda toma la primera salida: la ETSIIT queda a tu derecha, el edificio blanco con ventanas naranjas.",
+            "en": "At the roundabout take the first exit: ETSIIT is on your right, the white building with orange windows."
+          },
+          "photo": "foto_a_etsiit_n3_14"
+        },
+        {
+          "text": {
+            "es": "Esta es la entrada principal de la ETSIIT: entra por la puerta, bajo el rótulo de la Escuela.",
+            "en": "This is the main entrance of ETSIIT: go in through the door, under the School's sign."
+          },
+          "photo": "foto_fachada_principal"
+        }
+      ]
+    },
+    {
+      "id": "walk_leave_metro",
+      "title": {
+        "es": "De la ETSIIT a la parada de metro",
+        "en": "From ETSIIT to the metro stop"
+      },
+      "steps": [
+        {
+          "text": {
+            "es": "Sal de la ETSIIT y avanza por la acera principal, junto a la plaza de las palmeras.",
+            "en": "Leave ETSIIT and walk along the main pavement, next to the palm-tree square."
+          },
+          "photo": "foto_desde_etsiit_metro_01"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera, con la plaza de palmeras a tu izquierda y los edificios al fondo.",
+            "en": "Keep straight along the pavement, with the palm-tree square on your left and the buildings ahead."
+          },
+          "photo": "foto_desde_etsiit_metro_02"
+        },
+        {
+          "text": {
+            "es": "Sigue la acera con el seto a tu izquierda; al fondo hay contenedores.",
+            "en": "Follow the pavement with the hedge on your left; there are bins further ahead."
+          },
+          "photo": "foto_desde_etsiit_metro_03"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera, junto a la valla metálica de la obra.",
+            "en": "Keep straight along the pavement, next to the metal roadwork fence."
+          },
+          "photo": "foto_desde_etsiit_metro_04"
+        },
+        {
+          "text": {
+            "es": "Llegas a un paso de peatones: cruza la calle.",
+            "en": "You reach a pedestrian crossing: cross the street."
+          },
+          "photo": "foto_desde_etsiit_metro_05"
+        },
+        {
+          "text": {
+            "es": "Ya al otro lado, sigue por la acera pasando la cafetería de la esquina.",
+            "en": "On the other side, keep along the pavement past the café on the corner."
+          },
+          "photo": "foto_desde_etsiit_metro_06"
+        },
+        {
+          "text": {
+            "es": "Continúa por la acera, pasando por delante de la inmobiliaria de la esquina.",
+            "en": "Keep going along the pavement, past the estate agent on the corner."
+          },
+          "photo": "foto_desde_etsiit_metro_07"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera, con el edificio redondeado de color arena a tu izquierda y las palmeras al fondo.",
+            "en": "Keep straight along the pavement, with the round sand-coloured building on your left and the palm trees ahead."
+          },
+          "photo": "foto_desde_etsiit_metro_08"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera, con los coches aparcados a tu derecha.",
+            "en": "Keep straight along the pavement, with the parked cars on your right."
+          },
+          "photo": "foto_desde_etsiit_metro_09"
+        },
+        {
+          "text": {
+            "es": "Pasa por delante del comercio de rótulo verde y sigue recto por la acera.",
+            "en": "Walk past the shop with the green sign and keep straight along the pavement."
+          },
+          "photo": "foto_desde_etsiit_metro_10"
+        },
+        {
+          "text": {
+            "es": "En el cruce hay vallas de obra: sigue recto con cuidado.",
+            "en": "There are roadwork barriers at the junction: keep straight on carefully."
+          },
+          "photo": "foto_desde_etsiit_metro_11"
+        },
+        {
+          "text": {
+            "es": "Sigue la acera, con la carretera a tu derecha y los cipreses a tu izquierda.",
+            "en": "Follow the pavement, with the road on your right and the cypress trees on your left."
+          },
+          "photo": "foto_desde_etsiit_metro_12"
+        },
+        {
+          "text": {
+            "es": "Cruza por el paso de peatones cuando el semáforo esté en verde.",
+            "en": "Cross at the pedestrian crossing when the light is green."
+          },
+          "photo": "foto_desde_etsiit_metro_13"
+        },
+        {
+          "text": {
+            "es": "Tras cruzar, sigue recto por la acera, con la valla metálica a tu izquierda.",
+            "en": "After crossing, keep straight along the pavement, with the metal fence on your left."
+          },
+          "photo": "foto_desde_etsiit_metro_14"
+        },
+        {
+          "text": {
+            "es": "Continúa por la acera bajo los árboles; deja a tu derecha el paso de peatones.",
+            "en": "Keep along the pavement under the trees; leave the pedestrian crossing on your right."
+          },
+          "photo": "foto_desde_etsiit_metro_15"
+        },
+        {
+          "text": {
+            "es": "Sigue por la acera, entre los árboles, con la carretera a tu derecha.",
+            "en": "Keep going along the pavement between the trees, with the road on your right."
+          },
+          "photo": "foto_desde_etsiit_metro_16"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera junto al seto, con la carretera a tu derecha.",
+            "en": "Keep straight along the pavement next to the hedge, with the road on your right."
+          },
+          "photo": "foto_desde_etsiit_metro_17"
+        },
+        {
+          "text": {
+            "es": "Continúa por el paseo, bajo los árboles.",
+            "en": "Keep going along the walkway under the trees."
+          },
+          "photo": "foto_desde_etsiit_metro_18"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera, con el seto a tu izquierda y los árboles a lo largo de la calle.",
+            "en": "Keep straight along the pavement, with the hedge on your left and trees along the street."
+          },
+          "photo": "foto_desde_etsiit_metro_19"
+        },
+        {
+          "text": {
+            "es": "Llegas a un cruce: deja a tu derecha el paso de peatones y sigue recto por la acera junto al seto.",
+            "en": "You reach a junction: leave the pedestrian crossing on your right and keep straight along the pavement next to the hedge."
+          },
+          "photo": "foto_desde_etsiit_metro_20"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera junto al seto, con los coches aparcados a tu derecha.",
+            "en": "Keep straight along the pavement next to the hedge, with parked cars on your right."
+          },
+          "photo": "foto_desde_etsiit_metro_21"
+        },
+        {
+          "text": {
+            "es": "Sigue por la acera hacia el semáforo del fondo.",
+            "en": "Keep along the pavement towards the traffic light ahead."
+          },
+          "photo": "foto_desde_etsiit_metro_22"
+        },
+        {
+          "text": {
+            "es": "La acera gira a la derecha siguiendo la curva de la calle: continúa por ella.",
+            "en": "The pavement bends right following the curve of the street: keep along it."
+          },
+          "photo": "foto_desde_etsiit_metro_23"
+        },
+        {
+          "text": {
+            "es": "Cruza con cuidado las vías del metro; mira a ambos lados.",
+            "en": "Cross the metro tracks carefully; look both ways."
+          },
+          "photo": "foto_desde_etsiit_metro_24"
+        },
+        {
+          "text": {
+            "es": "Sigue por el paseo de losetas bajo los árboles, con el seto a tu izquierda.",
+            "en": "Keep along the tiled promenade under the trees, with the hedge on your left."
+          },
+          "photo": "foto_desde_etsiit_metro_25"
+        },
+        {
+          "text": {
+            "es": "Pasa junto al edificio de color óxido: la parada de metro está justo detrás.",
+            "en": "Walk past the rust-coloured building: the metro stop is right behind it."
+          },
+          "photo": "foto_desde_etsiit_metro_26"
+        },
+        {
+          "text": {
+            "es": "Llegas a la zona de la parada de metro: las vías quedan a tu izquierda, no las cruces; sigue hasta el andén.",
+            "en": "You reach the metro stop area: the tracks are on your left, do not cross them; carry on to the platform."
+          },
+          "photo": "foto_desde_etsiit_metro_27"
+        },
+        {
+          "text": {
+            "es": "Has llegado al andén de la parada de metro «Cerrillo de Maracena».",
+            "en": "You have reached the platform of the \"Cerrillo de Maracena\" metro stop."
+          },
+          "photo": "foto_desde_etsiit_metro_28"
+        }
+      ]
+    },
+    {
+      "id": "walk_leave_bus",
+      "title": {
+        "es": "De la ETSIIT a la parada de autobús (9 y N3)",
+        "en": "From ETSIIT to the bus stop (9 and N3)"
+      },
+      "steps": [
+        {
+          "text": {
+            "es": "Sal de la ETSIIT y avanza por la acera principal, junto a la plaza de las palmeras.",
+            "en": "Leave ETSIIT and walk along the main pavement, next to the palm-tree square."
+          },
+          "photo": "foto_desde_etsiit_metro_01"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera, con la plaza de palmeras a tu izquierda y los edificios al fondo.",
+            "en": "Keep straight along the pavement, with the palm-tree square on your left and the buildings ahead."
+          },
+          "photo": "foto_desde_etsiit_metro_02"
+        },
+        {
+          "text": {
+            "es": "Sigue la acera con el seto a tu izquierda; al fondo hay contenedores.",
+            "en": "Follow the pavement with the hedge on your left; there are bins further ahead."
+          },
+          "photo": "foto_desde_etsiit_metro_03"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera, junto a la valla metálica de la obra.",
+            "en": "Keep straight along the pavement, next to the metal roadwork fence."
+          },
+          "photo": "foto_desde_etsiit_metro_04"
+        },
+        {
+          "text": {
+            "es": "Llegas a un paso de peatones: cruza la calle.",
+            "en": "You reach a pedestrian crossing: cross the street."
+          },
+          "photo": "foto_desde_etsiit_metro_05"
+        },
+        {
+          "text": {
+            "es": "Ya al otro lado, sigue por la acera pasando la cafetería de la esquina.",
+            "en": "On the other side, keep along the pavement past the café on the corner."
+          },
+          "photo": "foto_desde_etsiit_metro_06"
+        },
+        {
+          "text": {
+            "es": "Continúa por la acera, pasando por delante de la inmobiliaria de la esquina.",
+            "en": "Keep going along the pavement, past the estate agent on the corner."
+          },
+          "photo": "foto_desde_etsiit_metro_07"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera, con el edificio redondeado de color arena a tu izquierda y las palmeras al fondo.",
+            "en": "Keep straight along the pavement, with the round sand-coloured building on your left and the palm trees ahead."
+          },
+          "photo": "foto_desde_etsiit_metro_08"
+        },
+        {
+          "text": {
+            "es": "Sigue recto por la acera, con los coches aparcados a tu derecha.",
+            "en": "Keep straight along the pavement, with the parked cars on your right."
+          },
+          "photo": "foto_desde_etsiit_metro_09"
+        },
+        {
+          "text": {
+            "es": "Llegas a un cruce con semáforo: cruza por el paso de peatones.",
+            "en": "You reach a junction with traffic lights: cross at the pedestrian crossing."
+          },
+          "photo": "foto_desde_etsiit_bus_10"
+        },
+        {
+          "text": {
+            "es": "Sigue por la acera; en la esquina un cartel indica «Calle Periodista Eugenio Selles».",
+            "en": "Keep along the pavement; a sign on the corner reads \"Calle Periodista Eugenio Selles\"."
+          },
+          "photo": "foto_desde_etsiit_bus_11"
+        },
+        {
+          "text": {
+            "es": "Cruza el siguiente paso de peatones.",
+            "en": "Cross the next pedestrian crossing."
+          },
+          "photo": "foto_desde_etsiit_bus_12"
+        },
+        {
+          "text": {
+            "es": "Sigue la acera, con el edificio de ladrillo y el grafiti a tu derecha.",
+            "en": "Follow the pavement, with the brick building and the graffiti on your right."
+          },
+          "photo": "foto_desde_etsiit_bus_13"
+        },
+        {
+          "text": {
+            "es": "Sigue por la acera hasta la parada: está junto a la autoescuela.",
+            "en": "Follow the pavement to the stop: it is next to the driving school."
+          },
+          "photo": "foto_desde_etsiit_bus_14"
+        },
+        {
+          "text": {
+            "es": "Esta es la parada: mira en el panel la línea (9 o N3) y los minutos de espera.",
+            "en": "This is the stop: check the panel for the line (9 or N3) and the waiting time."
+          },
+          "photo": "foto_desde_etsiit_bus_15"
+        }
+      ]
+    }
+  ],
+  "outside": [
+    {
+      "id": "bus",
+      "emoji": "🚌",
+      "walkRoute": "walk_bus",
+      "title": {
+        "es": "Autobús urbano (línea 9)",
+        "en": "City bus (line 9)"
+      },
+      "description": {
+        "es": "Toma la línea 9 (consulta los horarios actuales; la N3 tiene su propia opción) y bájate en la parada junto al edificio de ladrillo: son unos minutos andando hasta la ETSIIT.",
+        "en": "Take line 9 (check current timetables; N3 has its own option) and get off at the stop next to the brick building: it is a few minutes' walk to ETSIIT."
+      },
+      "getOff": {
+        "es": "Bájate en la parada junto al edificio de ladrillo y sigue la flecha.",
+        "en": "Get off at the stop next to the brick building and follow the arrow."
+      }
+    },
+    {
+      "id": "bus_n3",
+      "emoji": "🚌",
+      "walkRoute": "walk_n3",
+      "title": {
+        "es": "Autobús urbano (línea N3)",
+        "en": "City bus (line N3)"
+      },
+      "description": {
+        "es": "Toma la línea N3 (consulta los horarios actuales) y bájate en la parada con marquesina más cercana a la ETSIIT: desde allí son unos minutos andando.",
+        "en": "Take line N3 (check current timetables) and get off at the sheltered stop closest to ETSIIT: it is a few minutes' walk from there."
+      },
+      "getOff": {
+        "es": "Bájate en la parada con marquesina y sigue la flecha.",
+        "en": "Get off at the sheltered stop and follow the arrow."
+      }
+    },
+    {
+      "id": "metro",
+      "emoji": "🚇",
+      "walkRoute": "walk_metro",
+      "title": {
+        "es": "Metro",
+        "en": "Metro"
+      },
+      "description": {
+        "es": "Toma el metro hasta la parada Cerrillo Maracena y camina hasta la facultad.",
+        "en": "Take the metro to the Cerrillo Maracena stop and walk to the faculty."
+      },
+      "getOff": {
+        "es": "Sal de la parada de Cerrillo Maracena y sigue la flecha.",
+        "en": "Leave the Cerrillo Maracena stop and follow the arrow."
+      }
+    },
+    {
+      "id": "car",
+      "emoji": "🚗",
+      "walkRoute": "",
+      "title": {
+        "es": "Coche, taxi o a pie",
+        "en": "Car, taxi or on foot"
+      },
+      "description": {
+        "es": "Dirección: Calle Periodista Daniel Saucedo Aranda s/n, 18071 Granada.",
+        "en": "Address: Calle Periodista Daniel Saucedo Aranda s/n, 18071 Granada."
+      },
+      "getOff": {
+        "es": "Cuando estés cerca de la facultad, sigue la flecha hasta la entrada.",
+        "en": "When you are near the faculty, follow the arrow to the entrance."
+      }
+    }
+  ],
+  "subjects": [
+    {
+      "id": "npi",
+      "name": {
+        "es": "Nuevos Paradigmas de Interacción (NPI)",
+        "en": "New Interaction Paradigms (NPI)"
+      },
+      "term": 1,
+      "year": 4
+    },
+    {
+      "id": "pl",
+      "name": {
+        "es": "Procesadores de Lenguajes (PL)",
+        "en": "Language Processors (PL)"
+      },
+      "term": 1,
+      "year": 4
+    },
+    {
+      "id": "vc",
+      "name": {
+        "es": "Visión por Computador (VC)",
+        "en": "Computer Vision (VC)"
+      },
+      "term": 1,
+      "year": 4
+    }
+  ],
+  "teachers": [
+    {
+      "id": "cabrera",
+      "name": "Marcelino José Cabrera Cuevas",
+      "email": "mcabrera@ugr.es",
+      "office": "despachos_2",
+      "officeLabel": "2.3",
+      "tutoring": [
+        {
+          "day": 1,
+          "start": "11:30",
+          "end": "13:30"
+        },
+        {
+          "day": 4,
+          "start": "12:30",
+          "end": "14:30"
+        },
+        {
+          "day": 5,
+          "start": "10:30",
+          "end": "12:30"
+        }
+      ]
+    },
+    {
+      "id": "mesejo",
+      "name": "Pablo Mesejo Santiago",
+      "email": "pmesejo@ugr.es",
+      "office": "despachos_2",
+      "officeLabel": "2.4",
+      "tutoring": [
+        {
+          "day": 2,
+          "start": "10:00",
+          "end": "13:00"
+        },
+        {
+          "day": 3,
+          "start": "10:00",
+          "end": "13:00"
+        }
+      ]
+    },
+    {
+      "id": "tabik",
+      "name": "Siham Tabik Ouled Hrour",
+      "email": "siham@ugr.es",
+      "office": "despachos_3",
+      "officeLabel": "3.1",
+      "tutoring": [
+        {
+          "day": 1,
+          "start": "14:30",
+          "end": "15:30"
+        },
+        {
+          "day": 3,
+          "start": "14:00",
+          "end": "15:30"
+        },
+        {
+          "day": 4,
+          "start": "08:00",
+          "end": "10:30"
+        },
+        {
+          "day": 4,
+          "start": "14:30",
+          "end": "15:30"
+        }
+      ]
+    },
+    {
+      "id": "lopezcozar",
+      "name": "Ramón López-Cózar Delgado",
+      "email": "rlopezc@ugr.es",
+      "office": "despachos_3",
+      "officeLabel": "3.2",
+      "tutoring": [
+        {
+          "day": 2,
+          "start": "10:30",
+          "end": "13:30"
+        },
+        {
+          "day": 3,
+          "start": "10:30",
+          "end": "13:30"
+        }
+      ]
+    },
+    {
+      "id": "revelles",
+      "name": "Jorge Revelles Moreno",
+      "email": "jrevelle@ugr.es",
+      "office": "despachos_4",
+      "officeLabel": "4.1",
+      "tutoring": [
+        {
+          "day": 2,
+          "start": "09:30",
+          "end": "12:30"
+        },
+        {
+          "day": 4,
+          "start": "09:30",
+          "end": "10:30"
+        }
+      ]
+    }
+  ],
+  "timetable": [
+    {
+      "room": "aula_1_1",
+      "day": 4,
+      "start": "08:30",
+      "end": "10:30",
+      "subject": "npi",
+      "group": "",
+      "teacher": "cabrera",
+      "term": 1,
+      "pdfRoom": "0.5"
+    },
+    {
+      "room": "aula_2_3",
+      "day": 4,
+      "start": "10:30",
+      "end": "12:30",
+      "subject": "vc",
+      "group": "A1",
+      "teacher": "tabik",
+      "term": 1,
+      "pdfRoom": "3.8"
+    },
+    {
+      "room": "aula_3_4",
+      "day": 4,
+      "start": "10:30",
+      "end": "12:30",
+      "subject": "npi",
+      "group": "A2",
+      "teacher": "cabrera",
+      "term": 1,
+      "pdfRoom": "2.7"
+    },
+    {
+      "room": "aula_1_1",
+      "day": 4,
+      "start": "10:30",
+      "end": "12:30",
+      "subject": "pl",
+      "group": "A3",
+      "teacher": "revelles",
+      "term": 1,
+      "pdfRoom": "2.8"
+    },
+    {
+      "room": "aula_1_1",
+      "day": 4,
+      "start": "12:30",
+      "end": "14:30",
+      "subject": "vc",
+      "group": "",
+      "teacher": "mesejo",
+      "term": 1,
+      "pdfRoom": "0.5"
+    },
+    {
+      "room": "aula_2_3",
+      "day": 5,
+      "start": "08:30",
+      "end": "10:30",
+      "subject": "pl",
+      "group": "A1",
+      "teacher": "revelles",
+      "term": 1,
+      "pdfRoom": "2.8"
+    },
+    {
+      "room": "aula_3_4",
+      "day": 5,
+      "start": "08:30",
+      "end": "10:30",
+      "subject": "vc",
+      "group": "A2",
+      "teacher": "mesejo",
+      "term": 1,
+      "pdfRoom": "2.6"
+    },
+    {
+      "room": "aula_1_1",
+      "day": 5,
+      "start": "08:30",
+      "end": "10:30",
+      "subject": "npi",
+      "group": "A3",
+      "teacher": "cabrera",
+      "term": 1,
+      "pdfRoom": "2.7"
+    },
+    {
+      "room": "aula_1_1",
+      "day": 5,
+      "start": "10:30",
+      "end": "12:30",
+      "subject": "pl",
+      "group": "",
+      "teacher": "lopezcozar",
+      "term": 1,
+      "pdfRoom": "0.5"
+    },
+    {
+      "room": "aula_2_3",
+      "day": 5,
+      "start": "12:30",
+      "end": "14:30",
+      "subject": "npi",
+      "group": "A1",
+      "teacher": "cabrera",
+      "term": 1,
+      "pdfRoom": "2.7"
+    },
+    {
+      "room": "aula_3_4",
+      "day": 5,
+      "start": "12:30",
+      "end": "14:30",
+      "subject": "pl",
+      "group": "A2",
+      "teacher": "lopezcozar",
+      "term": 1,
+      "pdfRoom": "2.6"
+    },
+    {
+      "room": "aula_1_1",
+      "day": 5,
+      "start": "12:30",
+      "end": "14:30",
+      "subject": "vc",
+      "group": "A3",
+      "teacher": "mesejo",
+      "term": 1,
+      "pdfRoom": "3.2"
+    }
+  ],
+  "events": [
+    {
+      "id": "ev1",
+      "date": "2026-11-05 12:00",
+      "place": "aula_1_1",
+      "title": {
+        "es": "Charla de bienvenida",
+        "en": "Welcome talk"
+      },
+      "description": {
+        "es": "Presentación del curso para el alumnado de nuevo ingreso: cómo funciona la escuela, servicios y contactos útiles.",
+        "en": "Course introduction for new students: how the school works, services and useful contacts."
+      }
+    },
+    {
+      "id": "ev2",
+      "date": "2026-11-12 17:00",
+      "place": "aula_3_4",
+      "title": {
+        "es": "Taller de Git y GitHub",
+        "en": "Git and GitHub workshop"
+      },
+      "description": {
+        "es": "Curso práctico para trabajar en equipo con Git y GitHub: ramas, commits y pull requests. Trae tu portátil.",
+        "en": "Hands-on course on teamwork with Git and GitHub: branches, commits and pull requests. Bring your laptop."
+      }
+    },
+    {
+      "id": "ev3",
+      "date": "2026-11-20 10:00",
+      "place": "hall",
+      "title": {
+        "es": "Jornada de empresas",
+        "en": "Company fair"
+      },
+      "description": {
+        "es": "Empresas del sector tecnológico presentan sus ofertas de prácticas y empleo. Habrá charlas cortas y un espacio para entregar tu currículum.",
+        "en": "Tech companies present their internship and job offers. There will be short talks and a space to hand in your CV."
+      }
+    },
+    {
+      "id": "ev4",
+      "date": "2026-11-23 12:00",
+      "place": "salon_grados",
+      "title": {
+        "es": "Charla: inteligencia artificial en la industria",
+        "en": "Talk: artificial intelligence in industry"
+      },
+      "description": {
+        "es": "Una ingeniera del sector cuenta cómo se usa la IA en proyectos reales, qué perfiles buscan las empresas y qué conviene aprender ahora.",
+        "en": "An engineer from the industry explains how AI is used in real projects, which profiles companies look for and what is worth learning now."
+      }
+    },
+    {
+      "id": "ev5",
+      "date": "2026-11-24 16:00",
+      "place": "aula_3_4",
+      "title": {
+        "es": "Taller de Docker y contenedores",
+        "en": "Docker and containers workshop"
+      },
+      "description": {
+        "es": "Aprende a empaquetar una aplicación en un contenedor y a lanzarla en cualquier ordenador. Hace falta el portátil con Docker instalado.",
+        "en": "Learn to package an application in a container and run it on any computer. Bring a laptop with Docker installed."
+      }
+    },
+    {
+      "id": "ev6",
+      "date": "2026-11-25 11:30",
+      "place": "aula_2_3",
+      "title": {
+        "es": "Seminario de ciberseguridad",
+        "en": "Cybersecurity seminar"
+      },
+      "description": {
+        "es": "Cómo se protegen las empresas de los ataques más habituales: contraseñas, correos falsos y copias de seguridad. Con ejemplos y preguntas del público.",
+        "en": "How companies protect themselves from the most common attacks: passwords, fake emails and backups. With demos and audience questions."
+      }
+    },
+    {
+      "id": "ev7",
+      "date": "2026-11-26 17:00",
+      "place": "aula_1_1",
+      "title": {
+        "es": "Introducción a la programación competitiva",
+        "en": "Introduction to competitive programming"
+      },
+      "description": {
+        "es": "Resolveremos problemas en equipo al estilo de las maratones de programación. Sin experiencia previa: es una buena forma de entrenar la lógica.",
+        "en": "We will solve problems in teams, programming-contest style. No previous experience needed: a great way to train your logic."
+      }
+    },
+    {
+      "id": "ev8",
+      "date": "2026-11-30 10:00",
+      "place": "hall",
+      "title": {
+        "es": "Mesa redonda: egresados de la ETSIIT",
+        "en": "Round table: ETSIIT graduates"
+      },
+      "description": {
+        "es": "Antiguos alumnos cuentan su camino desde la carrera hasta su trabajo actual y responden a tus dudas sobre prácticas, másteres y primeros empleos.",
+        "en": "Former students tell their path from the degree to their current job and answer your questions about internships, master's degrees and first jobs."
+      }
+    },
+    {
+      "id": "ev9",
+      "date": "2026-12-01 12:00",
+      "place": "aula_2_3",
+      "title": {
+        "es": "Charla de movilidad Erasmus+",
+        "en": "Erasmus+ mobility talk"
+      },
+      "description": {
+        "es": "Información sobre plazos, destinos, becas y convalidaciones para estudiar un cuatrimestre fuera. Participan estudiantes que ya han vuelto.",
+        "en": "Information about deadlines, destinations, grants and credit recognition to study a term abroad. Students who are back share their experience."
+      }
+    },
+    {
+      "id": "ev10",
+      "date": "2026-12-03 16:30",
+      "place": "aula_3_4",
+      "title": {
+        "es": "Taller de desarrollo de apps Android",
+        "en": "Android app development workshop"
+      },
+      "description": {
+        "es": "Crea tu primera aplicación para Android paso a paso: pantallas, botones y uso de los sensores del móvil. Trae tu portátil con Android Studio.",
+        "en": "Build your first Android app step by step: screens, buttons and phone sensors. Bring a laptop with Android Studio."
+      }
+    },
+    {
+      "id": "ev11",
+      "date": "2026-12-09 11:00",
+      "place": "salon_grados",
+      "title": {
+        "es": "Conferencia: computación cuántica para curiosos",
+        "en": "Lecture: quantum computing for the curious"
+      },
+      "description": {
+        "es": "Qué es un ordenador cuántico, qué puede (y qué no puede) hacer hoy y por qué interesa tanto a la informática. No hace falta base de física.",
+        "en": "What a quantum computer is, what it can (and cannot) do today and why computer science cares so much. No physics background needed."
+      }
+    },
+    {
+      "id": "ev12",
+      "date": "2026-12-10 17:00",
+      "place": "aula_1_1",
+      "title": {
+        "es": "Torneo de videojuegos y juegos de mesa",
+        "en": "Video game and board game tournament"
+      },
+      "description": {
+        "es": "Tarde de juegos entre estudiantes y profesorado: torneos por equipos, premios sorpresa y juegos de mesa para quien prefiera algo más tranquilo.",
+        "en": "An afternoon of games between students and staff: team tournaments, surprise prizes and board games for those who prefer something calmer."
+      }
+    },
+    {
+      "id": "ev13",
+      "date": "2026-12-17 12:00",
+      "place": "hall",
+      "title": {
+        "es": "Chocolatada de Navidad",
+        "en": "Christmas hot chocolate"
+      },
+      "description": {
+        "es": "Despedimos el año en el hall con chocolate caliente y dulces, a cargo de la delegación de estudiantes. Ven a charlar con tus compañeros.",
+        "en": "We say goodbye to the year in the hall with hot chocolate and sweets, organised by the student council. Come and chat with your classmates."
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": "sv_secretaria",
+      "place": "secretaria",
+      "url": "https://etsiit.ugr.es/la-escuela/presentacion/secretaria",
+      "name": {
+        "es": "Secretaría",
+        "en": "Administration office"
+      },
+      "info": {
+        "es": "Matrícula, certificados y trámites administrativos.",
+        "en": "Enrolment, certificates and administrative procedures."
+      }
+    },
+    {
+      "id": "sv_biblioteca",
+      "place": "library",
+      "url": "https://etsiit.ugr.es/la-escuela/presentacion/instalaciones-servicios/biblioteca",
+      "name": {
+        "es": "Biblioteca",
+        "en": "Library"
+      },
+      "info": {
+        "es": "Préstamo de libros y salas de estudio.",
+        "en": "Book loans and study rooms."
+      }
+    },
+    {
+      "id": "sv_comedor",
+      "place": "comedor",
+      "url": "https://scu.ugr.es/pages/menu/llevar/menus",
+      "name": {
+        "es": "Comedor",
+        "en": "Dining hall"
+      },
+      "info": {
+        "es": "Comedor universitario. Consulta el menú del día.",
+        "en": "University dining hall. Check the daily menu."
+      }
+    },
+    {
+      "id": "sv_becas",
+      "place": "secretaria",
+      "url": "https://ve.ugr.es/servicios/becas/becas-y-ayudas",
+      "name": {
+        "es": "Becas",
+        "en": "Scholarships"
+      },
+      "info": {
+        "es": "Información sobre becas y ayudas al estudio.",
+        "en": "Information about scholarships and study grants."
+      }
+    },
+    {
+      "id": "sv_erasmus",
+      "place": "",
+      "url": "https://internacional.ugr.es",
+      "name": {
+        "es": "Erasmus y movilidad",
+        "en": "Erasmus and mobility"
+      },
+      "info": {
+        "es": "Programas de movilidad internacional.",
+        "en": "International mobility programmes."
+      }
+    },
+    {
+      "id": "sv_practicas",
+      "place": "",
+      "url": "https://etsiit.ugr.es/estudiantes/practicas-empresa",
+      "name": {
+        "es": "Prácticas de empresa",
+        "en": "Company internships"
+      },
+      "info": {
+        "es": "Información sobre prácticas en empresa.",
+        "en": "Information about company internships."
+      }
+    },
+    {
+      "id": "sv_deportes",
+      "place": "",
+      "url": "https://deportes.ugr.es",
+      "name": {
+        "es": "Deportes",
+        "en": "Sports"
+      },
+      "info": {
+        "es": "Actividades deportivas de la UGR.",
+        "en": "UGR sports activities."
+      }
+    }
+  ],
+  "graph": {
+    "photoRoutes": [
+      {
+        "from": "cafeteria",
+        "to": "hall",
+        "photos": [
+          "ruta_foto_hall_b_3",
+          "ruta_foto_escalera_sotano_2"
+        ]
+      },
+      {
+        "from": "comedor",
+        "to": "hall",
+        "photos": [
+          "ruta_foto_hall_b_3",
+          "ruta_foto_escalera_sotano_2"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "library",
+        "photos": [
+          "ruta_foto_hall_a_1",
+          "ruta_foto_planta1_biblioteca_1",
+          "ruta_foto_taquillas_biblioteca"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "cafeteria",
+        "photos": [
+          "ruta_foto_hall_a_4",
+          "ruta_foto_escalera_sotano_1",
+          "ruta_foto_hall_b_4"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "comedor",
+        "photos": [
+          "ruta_foto_hall_a_4",
+          "ruta_foto_escalera_sotano_1",
+          "ruta_foto_hall_b_5"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "delegacion",
+        "photos": [
+          "ruta_foto_hall_a_4",
+          "ruta_foto_edificio_b_entrada_1",
+          "ruta_foto_edificio_b_pasillo_3",
+          "ruta_foto_edificio_b_hall_1",
+          "ruta_foto_rellano_planta0_4",
+          "ruta_foto_rellano_planta1_5",
+          "ruta_foto_rellano_planta2_5",
+          "ruta_foto_rellano_planta3_5"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "secretaria",
+        "photos": [
+          "ruta_foto_hall_a_7"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "salida",
+        "photos": [
+          "ruta_foto_hall_a_3",
+          "ruta_foto_fachada_principal_2"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "salon_grados",
+        "photos": [
+          "ruta_foto_hall_a_4",
+          "ruta_foto_escalera_sotano_1",
+          "ruta_foto_hall_b_5"
+        ]
+      },
+      {
+        "from": "salon_grados",
+        "to": "hall",
+        "photos": [
+          "ruta_foto_hall_b_3",
+          "ruta_foto_escalera_sotano_2"
+        ]
+      },
+      {
+        "from": "salida",
+        "to": "hall",
+        "photos": [
+          "ruta_foto_acceso_lateral_2",
+          "ruta_foto_fachada_principal_1"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "wc_hall",
+        "photos": [
+          "ruta_foto_hall_a_2"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "ascensor_b",
+        "photos": [
+          "ruta_foto_hall_a_4",
+          "ruta_foto_edificio_b_entrada_1",
+          "ruta_foto_edificio_b_pasillo_3",
+          "ruta_foto_edificio_b_hall_1",
+          "ruta_foto_rellano_planta0_2"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "elevator",
+        "photos": [
+          "ruta_foto_hall_a_5"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "despacho:2",
+        "photos": [
+          "ruta_foto_hall_a_1",
+          "ruta_foto_planta1_biblioteca_2",
+          "ruta_foto_planta2_despachos_2"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "despacho:3",
+        "photos": [
+          "ruta_foto_hall_a_1",
+          "ruta_foto_planta1_biblioteca_2",
+          "ruta_foto_planta2_despachos_1",
+          "ruta_foto_planta3_despachos_2"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "despacho:4",
+        "photos": [
+          "ruta_foto_hall_a_1",
+          "ruta_foto_planta1_biblioteca_2",
+          "ruta_foto_planta2_despachos_1",
+          "ruta_foto_planta3_despachos_1",
+          "ruta_foto_planta4_despachos_2"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "aula:0:1-5",
+        "photos": [
+          "ruta_foto_hall_a_4",
+          "ruta_foto_edificio_b_entrada_1",
+          "ruta_foto_edificio_b_pasillo_1"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "aula:0:6-8",
+        "photos": [
+          "ruta_foto_hall_a_4",
+          "ruta_foto_edificio_b_entrada_1",
+          "ruta_foto_edificio_b_pasillo_3"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "aula:1:1-6",
+        "photos": [
+          "ruta_foto_hall_a_4",
+          "ruta_foto_edificio_b_entrada_1",
+          "ruta_foto_edificio_b_pasillo_3",
+          "ruta_foto_edificio_b_hall_1",
+          "ruta_foto_rellano_planta0_4",
+          "ruta_foto_rellano_planta1_1"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "aula:1:7-8",
+        "photos": [
+          "ruta_foto_hall_a_4",
+          "ruta_foto_edificio_b_entrada_1",
+          "ruta_foto_edificio_b_pasillo_3",
+          "ruta_foto_edificio_b_hall_1",
+          "ruta_foto_rellano_planta0_4",
+          "ruta_foto_rellano_planta1_2"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "aula:2:1-7",
+        "photos": [
+          "ruta_foto_hall_a_4",
+          "ruta_foto_edificio_b_entrada_1",
+          "ruta_foto_edificio_b_pasillo_3",
+          "ruta_foto_edificio_b_hall_1",
+          "ruta_foto_rellano_planta0_4",
+          "ruta_foto_rellano_planta1_5",
+          "ruta_foto_rellano_planta2_1"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "aula:2:8-10",
+        "photos": [
+          "ruta_foto_hall_a_4",
+          "ruta_foto_edificio_b_entrada_1",
+          "ruta_foto_edificio_b_pasillo_3",
+          "ruta_foto_edificio_b_hall_1",
+          "ruta_foto_rellano_planta0_4",
+          "ruta_foto_rellano_planta1_5",
+          "ruta_foto_rellano_planta2_2"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "aula:3:1-8",
+        "photos": [
+          "ruta_foto_hall_a_4",
+          "ruta_foto_edificio_b_entrada_1",
+          "ruta_foto_edificio_b_pasillo_3",
+          "ruta_foto_edificio_b_hall_1",
+          "ruta_foto_rellano_planta0_4",
+          "ruta_foto_rellano_planta1_5",
+          "ruta_foto_rellano_planta2_5",
+          "ruta_foto_rellano_planta3_1"
+        ]
+      },
+      {
+        "from": "hall",
+        "to": "aula:3:9-11",
+        "photos": [
+          "ruta_foto_hall_a_4",
+          "ruta_foto_edificio_b_entrada_1",
+          "ruta_foto_edificio_b_pasillo_3",
+          "ruta_foto_edificio_b_hall_1",
+          "ruta_foto_rellano_planta0_4",
+          "ruta_foto_rellano_planta1_5",
+          "ruta_foto_rellano_planta2_5",
+          "ruta_foto_rellano_planta3_2"
+        ]
+      }
+    ]
+  }
+}

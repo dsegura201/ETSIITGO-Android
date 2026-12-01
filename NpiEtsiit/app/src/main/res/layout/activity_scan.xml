@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Escáner único: sirve para el QR de un aula y para el QR personal de un amigo. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.budiyev.android.codescanner.CodeScannerView
+        android:id="@+id/scanner_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Panel inferior: qué se puede escanear y accesos directos -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_margin="12dp"
+        android:background="@drawable/bg_sheet_float"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            style="@style/Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/scan_hint"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/scan_kind_friend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_field"
+            android:drawableLeft="@drawable/ic_person"
+            android:drawablePadding="10dp"
+            android:drawableTint="@color/ink"
+            android:gravity="center_vertical"
+            android:minHeight="44dp"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:text="@string/scan_kind_friend"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/scan_flash"
+                style="@style/AppButtonSecondary"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginRight="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_button_pill_field"
+                android:paddingLeft="8dp"
+                android:paddingRight="8dp"
+                android:text="@string/scan_flash"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/scan_my_qr"
+                style="@style/AppButtonSecondary"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginRight="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_button_pill_field"
+                android:paddingLeft="8dp"
+                android:paddingRight="8dp"
+                android:text="@string/scan_my_qr"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/scan_friends"
+                style="@style/AppButtonSecondary"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginLeft="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_button_pill_field"
+                android:paddingLeft="8dp"
+                android:paddingRight="8dp"
+                android:text="@string/scan_friends"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

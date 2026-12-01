@@ -1,0 +1,8 @@
+foto_hall_a_4.png
+foto_edificio_b_entrada_1.png
+foto_edificio_b_pasillo_3.png
+foto_edficio_b_hall_1.png
+foto_rellano_planta0_4.png
+foto_rellano_planta1_5.png
+foto_rellano_planta2_5.png
+foto_rellano_planta3_2.png

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Control de ruido de la biblioteca: nivel actual, zonas, aviso y controles. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Aviso de ruido alto (solo visible cuando hay que avisar) -->
+        <TextView
+            android:id="@+id/noise_alert_banner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:accessibilityLiveRegion="assertive"
+            android:background="@drawable/bg_banner_alert"
+            android:padding="16dp"
+            android:text="@string/noise_alert"
+            android:textColor="@color/tint_red_fg"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <!-- Nivel actual -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingLeft="6dp"
+            android:paddingRight="6dp"
+            android:paddingTop="8dp">
+
+            <TextView
+                android:id="@+id/noise_db"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:importantForAccessibility="no"
+                android:letterSpacing="-0.05"
+                android:textSize="104sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/noise_state"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:accessibilityLiveRegion="polite"
+                android:letterSpacing="-0.02"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <es.ugr.npi.etsiit.NoiseBarView
+                android:id="@+id/noise_bar"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="22dp"
+                android:importantForAccessibility="no" />
+
+            <TextView
+                android:id="@+id/noise_legend"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/noise_pause"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="22dp"
+            android:text="@string/noise_pause" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="6dp"
+            android:layout_marginRight="6dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/noise_privacy"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="6dp"
+            android:layout_marginRight="6dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/noise_approx"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>

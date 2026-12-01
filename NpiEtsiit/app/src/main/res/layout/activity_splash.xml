@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bienvenida: logo, nombre de la app y lema, sobre el cielo del icono. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash">
+
+    <LinearLayout
+        android:id="@+id/splash_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp">
+
+        <ImageView
+            android:id="@+id/splash_logo"
+            android:layout_width="176dp"
+            android:layout_height="176dp"
+            android:background="@drawable/bg_splash_logo"
+            android:clipToOutline="true"
+            android:contentDescription="@string/app_name"
+            android:elevation="10dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/splash_logo" />
+
+        <TextView
+            android:id="@+id/splash_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:letterSpacing="-0.03"
+            android:text="@string/app_name"
+            android:textColor="#FFFFFF"
+            android:textSize="40sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/splash_tagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/splash_tagline"
+            android:textColor="#D9FFFFFF"
+            android:textSize="16sp" />
+    </LinearLayout>
+</FrameLayout>

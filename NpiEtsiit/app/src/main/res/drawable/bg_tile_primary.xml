@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo de las placas con foto (esquinas redondeadas que recortan la foto). -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#33FFFFFF">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#202020" />
+            <corners android:radius="26dp" />
+        </shape>
+    </item>
+</ripple>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lista de amigos. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/friends_scan"
+            style="@style/AppButton"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_marginRight="6dp"
+            android:layout_weight="1"
+            android:text="@string/friends_scan" />
+
+        <Button
+            android:id="@+id/friends_mine"
+            style="@style/AppButtonSecondary"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_marginLeft="6dp"
+            android:layout_weight="1"
+            android:text="@string/friends_mine" />
+    </LinearLayout>
+
+    <!-- Estado de la búsqueda de amigos cerca (Nearby); tocarlo la activa o la reinicia -->
+    <TextView
+        android:id="@+id/friends_nearby_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_field"
+        android:clickable="true"
+        android:focusable="true"
+        android:minHeight="44dp"
+        android:layout_marginTop="10dp"
+        android:gravity="center_vertical"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"
+        android:visibility="gone" />
+
+    <!-- Sin amigos: cara triste -->
+    <LinearLayout
+        android:id="@+id/friends_empty"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp">
+
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_sad" />
+
+        <TextView
+            style="@style/Heading"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="16dp"
+            android:text="@string/friends_empty_title" />
+
+        <TextView
+            style="@style/Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="6dp"
+            android:text="@string/friends_empty"
+            android:textColor="@color/text_secondary" />
+    </LinearLayout>
+
+    <ListView
+        android:id="@+id/friends_list"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1"
+        android:divider="@color/card_stroke"
+        android:dividerHeight="1dp" />
+</LinearLayout>

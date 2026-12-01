@@ -1,0 +1,180 @@
+# =====================================================================
+#  MAPA INTERIOR DE LA ETSIIT - ESTIMACIÓN (para que la revises)
+# =====================================================================
+#  Hecho a partir de las rutas que ya había en content.json y de mirar las fotos.
+#  Las conexiones marcadas con  # ESTIMADO  las he supuesto yo (sobre todo las de
+#  VUELTA y la unión entre el Edificio A y el B): corrígelas con lo que sabes.
+#  Formato: ver mapa_interior.txt (plantilla). No está cargado en la app.
+#  Sin nodo (siguen con su ruta de siempre desde la entrada): secretaria
+#  (todavía no tienen fotos reales).
+
+[NODOS]
+fachada               = foto_fachada_principal | 0 | Entrada principal / Main entrance
+hall_a                = foto_hall_a | 0 | Hall (entrada) / Hall (entrance)
+hall_b                = foto_hall_b | 0 | Hall (escalera y ascensor) / Hall (stairs and elevator)
+salon_grados          = foto_salon_grados | 0 | Salón de Grados / Graduation Hall
+escalera_sotano       = foto_escalera_sotano | 0 | Escalera al sótano / Stairs to the basement
+sotano_patio          = foto_sotano_patio | -1 | Sótano (cafetería y comedor) / Basement (cafeteria and dining hall)
+rellano_1             = foto_rellano_planta1 | 1 | Rellano de la planta 1 / Floor 1 landing
+planta1_biblioteca    = foto_planta1_biblioteca | 1 | Puerta de la Biblioteca / Library door
+biblioteca_barra      = foto_biblioteca_barra | 1 | Barra de la Biblioteca / Library desk
+taquillas_biblioteca  = foto_taquillas_biblioteca | 1 | Taquillas y entrada de la Biblioteca / Library lockers and entrance
+rellano_2             = foto_rellano_planta2 | 2 | Rellano de la planta 2 / Floor 2 landing
+planta2_despachos     = foto_planta2_despachos | 2 | Puerta de despachos (planta 2) / Offices door (floor 2)
+rellano_3             = foto_rellano_planta3 | 3 | Rellano de la planta 3 / Floor 3 landing
+planta3_despachos     = foto_planta3_despachos | 3 | Puerta de despachos (planta 3) / Offices door (floor 3)
+planta4_despachos     = foto_planta4_despachos | 4 | Puerta de despachos (planta 4) / Offices door (floor 4)
+planta5_despachos     = foto_planta5_despachos | 5 | Pasillo de despachos (planta 5) / Offices corridor (floor 5)
+entrada_a2            = foto_edificio_a_entrada2 | 0 | Segunda entrada del Edificio A / Second entrance of Building A
+acceso_lateral        = foto_acceso_lateral | 0 | Acceso lateral desde la calle / Side access from the street
+rampa_cubierta        = foto_rampa_cubierta | 0 | Rampa cubierta / Covered ramp
+pasaje_azul           = foto_pasaje_azul | 0 | Pasaje de azulejos azules / Blue-tiled passage
+patio_exterior        = foto_patio_exterior | 0 | Patio exterior / Outdoor courtyard
+edificio_b_escalera   = foto_edificio_b_escalera | 0 | Frente del Edificio B / Front of Building B
+edificio_b_entrada    = foto_edificio_b_entrada | 0 | Puertas del Edificio B / Building B doors
+edificio_b_hall       = foto_edificio_b_hall | 0 | Hall del Edificio B / Building B hall
+edificio_b_pasillo    = foto_edificio_b_pasillo | 0 | Pasillo de aulas (Edificio B) / Classroom corridor (Building B)
+
+[CONEXIONES]
+
+# --- ENTRADA Y HALL (Edificio A)
+# la escalera central tiene peldaños: no vale sin escaleras
+fachada -> hall_a [escalera] | Entra por la puerta principal, bajo el rótulo de la Escuela. | Go in through the main door, under the School sign. | 0.4,0.27,0.2,0.27
+# variante sin escaleras; coste 2 para que la normal prefiera la puerta de frente
+fachada -> hall_a [rampa] coste=2 | Sube por la rampa de la derecha hasta la puerta principal (la escalera central tiene peldaños). | Take the ramp on the right up to the main door (the central staircase has steps). | 0.62,0.33,0.38,0.57
+# ESTIMADO
+hall_a -> fachada [escalera] | Sal por la puerta principal. | Go out through the main door.
+# ESTIMADO: hall_a y hall_b son dos vistas del mismo hall
+hall_a -> hall_b | Avanza por el hall hacia la escalera y el ascensor, a la derecha. | Walk across the hall towards the stairs and the elevator on the right. | 0.5,0.22,0.45,0.55
+# ESTIMADO
+hall_b -> hall_a | Cruza el hall hacia la entrada, junto a la pantalla informativa. | Cross the hall towards the entrance, next to the information screen. | 0.3,0.18,0.35,0.4
+# ESTIMADO la zona
+hall_a -> escalera_sotano | Junto a la escalera del hall, ve hasta la escalera que baja al sótano. | Next to the hall stairs, go to the staircase that leads down to the basement. | 0.8,0.25,0.18,0.45
+# ESTIMADO
+escalera_sotano -> hall_a | Sube la escalera a la derecha y sigue hasta el hall. | Take the stairs on the right and continue to the hall.
+hall_b -> salon_grados | Cruza el hall: la puerta de madera con cristales de la izquierda es la del Salón de Grados. | Cross the hall: the wooden door with glass panes on the left is the Graduation Hall. | 0,0.2,0.11,0.4
+# ESTIMADO
+salon_grados -> hall_b | Sal del Salón de Grados por la puerta de madera y cruza el hall hacia la escalera. | Leave the Graduation Hall through the wooden door and cross the hall towards the stairs.
+
+# --- SÓTANO (cafetería, comedor)
+escalera_sotano -> sotano_patio [escalera] | Baja por esta escalera; el cartel indica «Comedor universitario» y el ascensor. | Go down these stairs; the sign points to the university dining hall and the elevator. | 0.32,0.42,0.4,0.3
+# ESTIMADO
+sotano_patio -> escalera_sotano [escalera] | Sube por la escalera hasta la planta baja. | Go up the stairs to the ground floor.
+
+# --- ASCENSOR (junto a la escalera del hall) - sin escaleras
+hall_b -> sotano_patio [ascensor] | Coge el ascensor, junto a la escalera, hasta la planta -1. | Take the elevator, next to the stairs, to floor -1. | 0.61,0.3,0.07,0.26
+# ESTIMADO
+sotano_patio -> hall_b [ascensor] | Coge el ascensor hasta la planta baja. | Take the elevator to the ground floor.
+hall_b -> rellano_1 [ascensor] | Coge el ascensor, junto a la escalera, hasta la planta 1. | Take the elevator, next to the stairs, to floor 1. | 0.61,0.3,0.07,0.26
+# ESTIMADO
+rellano_1 -> hall_b [ascensor] | Coge el ascensor hasta la planta baja. | Take the elevator to the ground floor.
+hall_b -> rellano_2 [ascensor] | Coge el ascensor, junto a la escalera, hasta la planta 2. | Take the elevator, next to the stairs, to floor 2. | 0.61,0.3,0.07,0.26
+# ESTIMADO
+rellano_2 -> hall_b [ascensor] | Coge el ascensor hasta la planta baja. | Take the elevator to the ground floor.
+hall_b -> rellano_3 [ascensor] | Coge el ascensor, junto a la escalera, hasta la planta 3. | Take the elevator, next to the stairs, to floor 3. | 0.61,0.3,0.07,0.26
+# ESTIMADO
+rellano_3 -> hall_b [ascensor] | Coge el ascensor hasta la planta baja. | Take the elevator to the ground floor.
+hall_b -> planta4_despachos [ascensor] | Coge el ascensor, junto a la escalera, hasta la planta 4. | Take the elevator, next to the stairs, to floor 4. | 0.61,0.3,0.07,0.26
+# ESTIMADO
+planta4_despachos -> hall_b [ascensor] | Coge el ascensor hasta la planta baja. | Take the elevator to the ground floor.
+hall_b -> planta5_despachos [ascensor] | Coge el ascensor, junto a la escalera, hasta la planta 5. | Take the elevator, next to the stairs, to floor 5. | 0.61,0.3,0.07,0.26
+# ESTIMADO
+planta5_despachos -> hall_b [ascensor] | Coge el ascensor hasta la planta baja. | Take the elevator to the ground floor.
+
+# --- ESCALERAS ENTRE PLANTAS (el rellano de cada planta está en la escalera)
+hall_b -> rellano_1 [escalera] | Cruza el hall y sube por la escalera de la derecha hasta la planta 1. | Cross the hall and go up the stairs on the right to floor 1. | 0.83,0.14,0.17,0.52
+# ESTIMADO
+rellano_1 -> hall_b [escalera] | Baja por la escalera hasta la planta baja. | Go down the stairs to the ground floor.
+# ESTIMADO
+rellano_1 -> rellano_2 [escalera] | Sigue subiendo por la escalera hasta la planta 2. | Keep going up the stairs to floor 2.
+# ESTIMADO
+rellano_2 -> rellano_1 [escalera] | Baja por la escalera hasta la planta 1. | Go down the stairs to floor 1.
+# ESTIMADO
+rellano_2 -> rellano_3 [escalera] | Sigue subiendo por la escalera hasta la planta 3. | Keep going up the stairs to floor 3.
+# ESTIMADO
+rellano_3 -> rellano_2 [escalera] | Baja por la escalera hasta la planta 2. | Go down the stairs to floor 2.
+# ESTIMADO
+rellano_3 -> planta4_despachos [escalera] | Sigue subiendo por la escalera hasta la planta 4. | Keep going up the stairs to floor 4.
+# ESTIMADO
+planta4_despachos -> rellano_3 [escalera] | Baja por la escalera hasta la planta 3. | Go down the stairs to floor 3.
+# ESTIMADO
+planta4_despachos -> planta5_despachos [escalera] | Sigue subiendo por la escalera hasta la planta 5. | Keep going up the stairs to floor 5.
+# ESTIMADO
+planta5_despachos -> planta4_despachos [escalera] | Baja por la escalera hasta la planta 4. | Go down the stairs to floor 4.
+
+# --- PLANTA 1: Biblioteca
+# ESTIMADO
+rellano_1 -> planta1_biblioteca | Sigue el pasillo hasta la puerta doble con el cartel «Biblioteca». | Follow the corridor to the double door with the "Library" sign. | 0.6,0.28,0.3,0.4
+# ESTIMADO
+planta1_biblioteca -> rellano_1 | Vuelve por el pasillo hasta el rellano de la escalera. | Go back along the corridor to the stairs landing.
+planta1_biblioteca -> biblioteca_barra | Sigue recto, pasando esa puerta. | Keep straight on, past that door. | 0.5,0.1,0.3,0.65
+# ESTIMADO
+biblioteca_barra -> planta1_biblioteca | Sal por la puerta doble hacia el pasillo. | Go out through the double door into the corridor.
+biblioteca_barra -> taquillas_biblioteca | Pasa junto a la barra circular de madera: es la zona de taquillas de la biblioteca. | Walk past the round wooden desk: that is the library locker area.
+# ESTIMADO
+taquillas_biblioteca -> biblioteca_barra | Vuelve junto a la barra circular de madera. | Go back past the round wooden desk.
+
+# --- PLANTAS 2 y 3: despachos
+# ESTIMADO la zona
+rellano_2 -> planta2_despachos | Sigue por el pasillo hasta la puerta «2» de los departamentos. | Follow the corridor to door "2" of the departments. | 0.48,0.28,0.42,0.36
+# ESTIMADO
+planta2_despachos -> rellano_2 | Vuelve al rellano de la escalera. | Go back to the stairs landing.
+# ESTIMADO la zona
+rellano_3 -> planta3_despachos | Sigue por el pasillo hasta la puerta «3» de los departamentos. | Follow the corridor to door "3" of the departments. | 0.48,0.22,0.4,0.38
+# ESTIMADO
+planta3_despachos -> rellano_3 | Vuelve al rellano de la escalera. | Go back to the stairs landing.
+
+# --- SEGUNDA ENTRADA DEL EDIFICIO A (ESTIMADO: no sé a qué zona del hall da)
+# ESTIMADO
+entrada_a2 -> hall_a | Entra por las puertas automáticas (rótulo «Administración, Biblioteca y Departamentos»). | Go in through the automatic doors (sign: "Administration, Library and Departments"). | 0.33,0.24,0.35,0.28
+# ESTIMADO
+hall_a -> entrada_a2 | Sal por las puertas automáticas. | Go out through the automatic doors.
+
+# --- EDIFICIO B (aulas de la planta 0) y PATIO
+# ESTIMADO: une el Edificio A con el pasaje; confirma por dónde se pasa de uno a otro
+salon_grados -> pasaje_azul | Sal por la otra puerta del Salón de Grados al pasaje cubierto de azulejos azules. | Leave through the other door of the Graduation Hall into the blue-tiled covered passage.
+# ESTIMADO
+pasaje_azul -> salon_grados | Entra por la puerta del Salón de Grados (a la izquierda) y cruza el salón hasta el hall. | Go in through the Graduation Hall door (on the left) and cross it to the hall. | 0.02,0.15,0.2,0.4
+acceso_lateral -> rampa_cubierta [rampa] | Desde la calle llegas a este lateral del edificio (puerta «Acceso directo edificio aulas»). Sigue por la rampa de la izquierda. | From the street you reach this side of the building (door "Direct access to classroom building"). Follow the ramp on the left. | 0,0.4,0.52,0.22
+# ESTIMADO
+rampa_cubierta -> acceso_lateral [rampa] | Baja por la rampa cubierta hasta la calle. | Go down the covered ramp to the street.
+rampa_cubierta -> pasaje_azul [rampa] | Sigue por la rampa cubierta (con la valla ondulada a la derecha) hasta el final. | Follow the covered ramp (corrugated fence on your right) to the end. | 0.52,0.4,0.25,0.52
+# ESTIMADO
+pasaje_azul -> rampa_cubierta [rampa] | Sigue el pasaje hasta la rampa cubierta que baja a la calle. | Follow the passage to the covered ramp that leads down to the street.
+pasaje_azul -> edificio_b_escalera | Al final, gira a la izquierda por el pasaje cubierto de azulejos azules (a la izquierda hay otra puerta del Salón de Grados). | At the end, turn left along the blue-tiled covered passage (on the left there is another door of the Graduation Hall). | 0.3,0.45,0.3,0.35
+# ESTIMADO
+edificio_b_escalera -> pasaje_azul | Vuelve por el pasaje cubierto de azulejos azules. | Go back along the blue-tiled covered passage.
+edificio_b_escalera -> edificio_b_entrada | Verás las puertas de cristal del «Edificio B · Aulas y Laboratorios» (la escalera metálica de la derecha no es necesaria). | You will see the glass doors of "Building B · Classrooms and Labs" (you do not need the metal staircase on the right). | 0.28,0.17,0.29,0.27
+# ESTIMADO
+edificio_b_entrada -> edificio_b_escalera | Sal del edificio y vuelve hacia el pasaje. | Leave the building and go back towards the passage.
+edificio_b_entrada -> edificio_b_hall | Entra por las puertas automáticas. | Go in through the automatic doors. | 0.28,0.32,0.5,0.27
+# ESTIMADO
+edificio_b_hall -> edificio_b_entrada | Sal por las puertas automáticas. | Go out through the automatic doors.
+edificio_b_hall -> edificio_b_pasillo | En el hall del Edificio B (directorio a la izquierda) sigue por el pasillo del fondo: ahí están las aulas 0.1 a 0.8. | In the Building B hall (directory on the left) go along the corridor at the back: classrooms 0.1 to 0.8 are there. | 0.6,0.18,0.2,0.3
+# ESTIMADO
+edificio_b_pasillo -> edificio_b_hall | Vuelve por el pasillo hasta el hall. | Go back along the corridor to the hall.
+# ESTIMADO la zona
+pasaje_azul -> patio_exterior | Sigue por el pasaje: el patio exterior queda entre los edificios. | Follow the passage: the outdoor courtyard is between the buildings. | 0.3,0.45,0.3,0.35
+# ESTIMADO
+patio_exterior -> pasaje_azul | Vuelve al pasaje cubierto de azulejos azules. | Go back to the blue-tiled covered passage.
+
+[DESTINOS]
+hall          = hall_a
+elevator      = hall_b
+salon_grados  = salon_grados
+cafeteria     = sotano_patio
+comedor       = sotano_patio
+aula_1_1      = rellano_1
+library       = taquillas_biblioteca
+aula_2_3      = rellano_2
+despacho_2_10 = planta2_despachos
+lab_3_4       = rellano_3
+despachos_3   = planta3_despachos
+despachos_4   = planta4_despachos
+despachos_5   = planta5_despachos
+entrada_a     = entrada_a2
+aulas_0       = edificio_b_pasillo
+patio         = patio_exterior
+
+[ENTRADAS]
+fuera = fachada

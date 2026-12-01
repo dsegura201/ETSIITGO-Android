@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Círculo dibujado a mano con flecha: ilustra el gesto de la próxima clase. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="66dp"
+    android:height="56dp"
+    android:viewportWidth="74"
+    android:viewportHeight="62">
+    <path
+        android:pathData="M46,10C30,4 10,14 9,31c-1,17 20,26 38,19 14,-5 20,-20 12,-31C54,12 44,9 35,12"
+        android:strokeColor="#121212"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M35,12l10,-6M35,12l9,9"
+        android:strokeColor="#121212"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+</vector>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cabecera del menú principal: esquinas redondeadas (recorta la foto de la fachada). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#202020" />
+    <corners android:radius="34dp" />
+</shape>

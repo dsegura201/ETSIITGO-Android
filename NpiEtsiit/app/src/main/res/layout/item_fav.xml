@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Un dato para amigos: categoría a la izquierda y desplegable con las opciones a la derecha. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:minHeight="52dp"
+    android:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/fav_label"
+        style="@style/Body"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.9"
+        android:importantForAccessibility="no"
+        android:paddingRight="8dp"
+        android:textSize="15sp" />
+
+    <Spinner
+        android:id="@+id/fav_spinner"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_weight="1.1" />
+</LinearLayout>

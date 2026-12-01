@@ -1,0 +1,3 @@
+foto_hall_a_4.png
+foto_edificio_b_entrada_1.png
+foto_edificio_b_pasillo_1.png

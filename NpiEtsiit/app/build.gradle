@@ -1,0 +1,39 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'es.ugr.npi.etsiit'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "es.ugr.npi.etsiit"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    lint {
+        // El proyecto usa solo clases del framework (sin AppCompat) a propósito.
+        abortOnError false
+    }
+}
+
+dependencies {
+    // Lector de códigos QR / barras (basado en ZXing). Ver https://github.com/yuriy-budiyev/code-scanner
+    implementation 'com.github.yuriy-budiyev:code-scanner:2.3.2'
+    // ZXing ya viene incluido por code-scanner; se declara para usar com.google.zxing.Result sin depender de eso.
+    implementation 'com.google.zxing:core:3.5.3'
+    // Conexión directa entre móviles (Bluetooth + Wi-Fi, sin internet): emparejar por QR, amigos cerca y mensajes.
+    implementation 'com.google.android.gms:play-services-nearby:19.3.0'
+}

@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Textos en inglés (idioma por defecto). La versión en español está en values-es/strings.xml -->
+<resources>
+    <string name="app_name">ETSIIT Go</string>
+
+    <!-- Genéricos -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="done">Done</string>
+    <string name="save">Save</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="finish">Finish</string>
+    <string name="today">today</string>
+    <string name="not_now">Not now</string>
+    <string name="open_settings">Open settings</string>
+    <string name="open_location_settings">Open location settings</string>
+    <string name="enable_location">Enable location</string>
+    <string name="take_me_there">Take me there</string>
+    <string name="take_me_to_office">Go to the floor</string>
+    <string name="open_website">Open website</string>
+    <string name="send_email">Send e-mail</string>
+    <string name="show_options">Show options</string>
+    <string name="empty_list">Nothing found.</string>
+
+    <!-- Pantalla principal -->
+    <string name="navigate">Go to a place</string>
+    <string name="floor_maps">Floor maps</string>
+    <string name="next_class">My next class</string>
+    <string name="teachers">Teachers</string>
+    <string name="services">UGR services</string>
+    <string name="events">Events</string>
+    <string name="outside_routes">Getting to ETSIIT</string>
+    <string name="profile">Profile</string>
+    <string name="hello">Hello,</string>
+    <string name="home_navigate">Navigate</string>
+    <string name="home_navigate_sub">Step-by-step guide</string>
+    <string name="home_scan">Scan QR</string>
+    <string name="home_scan_sub">Add friends</string>
+    <string name="home_explore">Explore</string>
+    <string name="home_floors">Floor maps</string>
+    <string name="home_teachers">Teachers</string>
+    <string name="home_services">Services</string>
+    <string name="home_events">Events</string>
+    <string name="home_outside">Getting here</string>
+    <string name="home_profile">Profile</string>
+    <string name="chip_inside">You are at ETSIIT</string>
+    <string name="chip_outside">%1$s away · How to get there</string>
+    <string name="chip_far">Far from ETSIIT (%1$d km) · How to get there</string>
+    <string name="distance_km_int">%1$d km</string>
+    <string name="next_label_in_min">Next class · in %1$d min</string>
+    <string name="next_label_today">Next class · today</string>
+    <string name="next_label_day">Next class · %1$s</string>
+    <string name="next_card_pick_title">Choose your subjects</string>
+    <string name="next_card_pick_detail">Open your profile to set them</string>
+    <string name="next_card_none_title">No upcoming classes</string>
+    <string name="next_card_none_detail">None found for your subjects</string>
+    <string name="next_card_room">%1$s · %2$s</string>
+    <string name="next_card_time">%1$s – %2$s</string>
+
+    <!-- Ubicación -->
+    <string name="locating">Looking for your location…</string>
+    <string name="status_inside">You are at ETSIIT.</string>
+    <string name="status_outside">You are %1$s away from ETSIIT.</string>
+    <string name="status_location_unknown">Your location is not available.</string>
+    <string name="status_no_fix">Could not get your location. Try going outside or check that GPS is on.</string>
+    <string name="distance_km">%1$.1f km</string>
+    <string name="distance_m">%1$d m</string>
+    <string name="banner_location_permission">Allow location to know whether you are at the faculty and to guide you here.</string>
+    <string name="banner_location_off">Location is turned off. Turn it on to use this feature.</string>
+    <string name="rationale_location">The app uses your location only to know whether you are at ETSIIT and to point you towards it. It is never sent anywhere.</string>
+    <string name="permission_location_denied">Location permission was denied. You can allow it in the app settings.</string>
+    <string name="permission_location_denied_short">Without location permission some features are not available.</string>
+    <string name="outside_title">You seem to be away from ETSIIT</string>
+    <string name="outside_message">Do you want to see how to get to the faculty?</string>
+
+    <!-- Rutas desde fuera -->
+    <string name="outside_header">How are you coming to ETSIIT? Choose an option and we will guide you.</string>
+    <string name="outside_took_it">I\'m on my way</string>
+    <!-- Cómo ir desde la ETSIIT (metro, autobús...) -->
+    <string name="leave_routes">Getting from ETSIIT</string>
+    <string name="leave_entry_sub">Photo guide from the faculty to the metro or bus stop</string>
+    <string name="leave_header">Where are you going? Choose a destination and we will guide you with photos from ETSIIT.</string>
+    <string name="leave_item_sub">Photo guide · %1$d steps</string>
+    <string name="compass_title">Walking to ETSIIT</string>
+    <string name="compass_arrow_description">Arrow pointing in the direction of ETSIIT</string>
+    <string name="compass_following">Follow the arrow.</string>
+    <string name="compass_waiting_gps">Waiting for a GPS signal… try to stay outdoors.</string>
+    <string name="compass_no_sensor">This phone has no compass sensor, so the arrow is not available.</string>
+    <string name="compass_photo_guide">Photo guide from the stop</string>
+    <string name="compass_arrived_title">You have arrived!</string>
+    <string name="compass_arrived_message">You are at ETSIIT. Where do you want to go inside?</string>
+    <string name="compass_where_to">Choose a place</string>
+
+    <!-- Guía con fotos -->
+    <string name="step_of">Step %1$d of %2$d</string>
+    <string name="read_aloud">Read aloud</string>
+    <string name="route_not_available">There is no photo route to this place yet. Here is the floor map.</string>
+    <string name="no_step_free_route">There is no step-free route to this place yet. The standard route may include stairs.</string>
+    <string name="place_unknown">Unknown place.</string>
+    <string name="arrived_title">You have arrived</string>
+    <string name="arrived_at">You have arrived at %1$s.</string>
+    <string name="arrived_generic">You have reached your destination.</string>
+    <string name="room_info">Room info</string>
+    <string name="hint_gestures">Tip: wave your hand over the top of the phone for the next step, or flick the phone right / left to go forward / back.</string>
+    <string name="hint_no_proximity">Tip: flick the phone right / left to go forward / back. (This phone has no proximity sensor.)</string>
+    <string name="hint_no_accelerometer">Tip: wave your hand over the top of the phone for the next step. (This phone has no accelerometer.)</string>
+    <string name="hint_buttons_only">Use the buttons to move between steps.</string>
+    <string name="tts_unavailable">Spoken instructions are not available: the text-to-speech engine or language is missing.</string>
+
+    <!-- QR / cámara -->
+    <string name="scan_title">Scan QR</string>
+    <string name="scan_hint">Point the camera at a QR code</string>
+    <string name="scan_again">Scan again</string>
+    <string name="qr_unknown">That room was not found.</string>
+    <string name="rationale_camera">The camera is only used to read your friends\' QR codes. No photos are taken or stored.</string>
+    <string name="permission_camera_denied">Camera permission was denied. You can allow it in the app settings.</string>
+    <string name="permission_camera_denied_short">The camera is needed to scan QR codes.</string>
+    <string name="error_no_camera">This device has no camera, so QR codes cannot be scanned.</string>
+    <string name="error_camera">The camera could not be started: %1$s</string>
+
+    <!-- Información de aula -->
+    <string name="room_now">Right now</string>
+    <string name="room_next">Next class today</string>
+    <string name="room_today">All classes today</string>
+    <string name="room_no_class_now">No class at this moment.</string>
+    <string name="room_no_more_today">No more classes today.</string>
+    <string name="room_no_classes_today">No classes scheduled today.</string>
+    <string name="show_floor_map">Show floor map</string>
+    <string name="group_label">Group %1$s</string>
+    <string name="demo_time_note">Demo mode: showing information for %1$s %2$s.</string>
+
+    <!-- Próxima clase -->
+    <string name="next_class_message">%1$s in %2$s at %3$s (%4$s).</string>
+    <string name="next_class_no_subjects">Choose your subjects in your profile first.</string>
+    <string name="next_class_none">No upcoming classes found for your subjects.</string>
+
+    <!-- Listas -->
+    <string name="search_places">Search a place…</string>
+    <string name="search_teachers">Search a teacher…</string>
+    <string name="search_services">Search a service…</string>
+    <string name="teacher_office">Office: %1$s</string>
+    <string name="teacher_tutoring">Tutoring hours:</string>
+    <string name="teacher_in_tutoring_now">Right now it is tutoring time: they should be in their office.</string>
+    <string name="error_no_email_app">No e-mail app is installed.</string>
+    <string name="type_place">Place</string>
+    <string name="type_room">Classroom</string>
+    <string name="type_office">Office</string>
+    <string name="type_service">Service</string>
+
+    <!-- Planos -->
+    <string name="floor_maps_hint">Pinch to zoom, drag to move, double-tap to fit.</string>
+
+    <!-- Perfil -->
+    <string name="profile_name">Your name</string>
+    <string name="profile_name_required">Please enter your name.</string>
+    <string name="profile_language">Language</string>
+    <string name="profile_subjects">My subjects</string>
+    <string name="profile_choose_subjects">Choose subjects</string>
+    <string name="profile_no_subjects">No subjects chosen yet.</string>
+    <string name="profile_accessibility">Accessibility</string>
+    <string name="profile_mobility">Reduced mobility: avoid stairs and steps</string>
+    <string name="profile_vision">Low vision: larger text and spoken instructions</string>
+    <string name="profile_gestures">Gesture controls (hand over the sensor, flick the phone)</string>
+    <string name="profile_vibration">Vibration feedback</string>
+    <string name="profile_demo">Demo mode</string>
+    <string name="profile_demo_switch">Simulate a day and time</string>
+    <string name="profile_saved">Profile saved.</string>
+
+    <!-- Errores -->
+    <string name="error_title">Something went wrong</string>
+    <string name="error_content">The app data could not be loaded. Please reinstall the app.</string>
+    <string name="error_no_internet">There is no Internet connection. Connect to Wi-Fi or mobile data and try again.</string>
+    <string name="error_no_browser">No web browser is installed.</string>
+
+    <string-array name="days">
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+    </string-array>
+
+    <!-- Pantalla de bienvenida (primer uso): sin traducir a propósito, se ve antes de elegir idioma. -->
+    <string name="welcome_choose" translatable="false">Elige tu idioma\nChoose your language</string>
+    <string name="welcome_later" translatable="false">Puedes cambiarlo más tarde en tu perfil\nYou can change it later in your profile</string>
+    <string-array name="welcome_greetings" translatable="false">
+        <item>Hola</item>
+        <item>Hello</item>
+        <item>Bonjour</item>
+        <item>Ciao</item>
+        <item>Hallo</item>
+        <item>Olá</item>
+        <item>你好</item>
+        <item>こんにちは</item>
+        <item>Привет</item>
+    </string-array>
+
+    <string-array name="language_options">
+        <item>System default</item>
+        <item>Español</item>
+        <item>English</item>
+    </string-array>
+
+    <!-- Control de ruido de la biblioteca (micrófono) -->
+    <string name="noise_title">Library noise</string>
+    <string name="home_noise">Noise</string>
+    <string name="noise_measuring">Measuring…</string>
+    <string name="noise_paused">Paused</string>
+    <string name="noise_no_value">-- dB</string>
+    <string name="noise_state_quiet">Quiet</string>
+    <string name="noise_state_moderate">Moderate noise</string>
+    <string name="noise_state_loud">Too loud</string>
+    <string name="noise_legend">Quiet: under %1$d dB · Moderate: up to %2$d dB · Too loud: above</string>
+    <string name="noise_alert">Too much noise for a library. Please lower your voice.</string>
+    <string name="noise_auto_started">You are at the library: noise control on.</string>
+    <string name="noise_pause">Pause</string>
+    <string name="noise_resume">Resume</string>
+    <string name="noise_privacy">Only the volume is measured. No audio is recorded, saved or sent anywhere, and measuring stops when you leave this screen.</string>
+    <string name="noise_approx">Values are approximate: they depend on your phone\'s microphone.</string>
+    <string name="rationale_microphone">The microphone is only used to measure how loud it is around you. No audio is recorded or stored.</string>
+    <string name="permission_microphone_denied">Microphone permission was denied. You can allow it in the app settings.</string>
+    <string name="permission_microphone_denied_short">The microphone is needed to measure the noise.</string>
+    <string name="error_no_microphone">This device has no microphone, so noise cannot be measured.</string>
+    <string name="error_microphone">The microphone could not be used: %1$s</string>
+    <string name="error_microphone_busy">The microphone is being used by another app. Close it and try again.</string>
+    <string name="error_microphone_unsupported">this phone does not support audio capture</string>
+    <string name="error_microphone_lost">the audio stream stopped</string>
+
+    <!-- My timetable and lab subgroups -->
+    <string name="home_schedule">My timetable</string>
+    <string name="home_schedule_sub">Your week of classes</string>
+    <string name="profile_subgroups">Theory group and lab subgroup</string>
+    <string name="profile_subgroups_hint">Next to each subject, pick the group (A morning or B afternoon) if it has one; below it, your lab subgroup (A1, A2… or B1, B2…).</string>
+    <string name="subgroup_none">Not chosen</string>
+    <string name="subgroup_for">Lab subgroup for %1$s</string>
+    <string name="schedule_term_1">1st term</string>
+    <string name="schedule_term_2">2nd term</string>
+    <string name="schedule_today">%1$s · today</string>
+    <string name="schedule_no_subjects">You have not chosen any subjects yet. Choose them in your profile to see your timetable.</string>
+    <string name="schedule_choose">Choose subjects</string>
+    <string name="schedule_empty_term">You have no classes this term.</string>
+    <string name="profile_pick_theory_first">Pick the group first</string>
+    <string name="profile_practice_label">Lab subgroup</string>
+    <string name="theory_group_for">Theory group for %1$s</string>
+    <string name="theory_group_a">Group A (morning)</string>
+    <string name="theory_group_b">Group B (afternoon)</string>
+    <string name="lesson_theory_group">Theory · Group %1$s</string>
+    <string name="schedule_pick_groups">Choose your theory group and lab subgroup in your profile to see only your classes.</string>
+    <string name="lesson_theory">Theory</string>
+    <string name="lesson_practice">Lab %1$s</string>
+    <string name="schedule_lesson_cd">%1$s, %2$s, %3$s, %4$s. Tap to go to the room.</string>
+    <plurals name="schedule_classes">
+        <item quantity="one">%1$d class</item>
+        <item quantity="other">%1$d classes</item>
+    </plurals>
+    <string name="schedule_count">%1$s · %2$s</string>
+    <string name="duration_h">%1$d h</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="schedule_now">Now</string>
+    <string name="schedule_done">Finished</string>
+    <string name="schedule_in">in %1$s</string>
+    <string name="schedule_remaining">%1$s left · ends at %2$s</string>
+    <string name="schedule_no_classes_day">You have no classes this day.</string>
+    <string name="schedule_tip">Tap a class to be guided to its room</string>
+    <string name="schedule_day_cd">%1$s, %2$s</string>
+    <string-array name="days_short">
+        <item>Mon</item>
+        <item>Tue</item>
+        <item>Wed</item>
+        <item>Thu</item>
+        <item>Fri</item>
+        <item>Sat</item>
+        <item>Sun</item>
+    </string-array>
+
+    <!-- Diseño mapa primero: buscador, ficha de lugar y selector de planta -->
+    <string name="search_hint_home">Search a classroom, office or service</string>
+    <string name="go_back">Back</string>
+    <string name="clear_search">Clear search</string>
+    <string name="search_all">All</string>
+    <string name="floor_option">Floor: %1$s</string>
+    <string name="place_start">Start</string>
+    <string name="place_step_free">Step-free route</string>
+    <string name="place_stat_steps">steps</string>
+    <string name="place_stat_floor">floor</string>
+    <string name="place_stat_step_free">step-free</string>
+    <string name="place_yes">Yes</string>
+    <string name="place_no">No</string>
+    <string name="chip_enable_location">Enable location</string>
+    <string name="chip_location_off">Location off · Turn on</string>
+    <string name="chip_no_fix">Location unavailable</string>
+    <string name="home_tagline">Your guide to ETSIIT</string>
+    <string name="home_hello_name">Hello, %1$s</string>
+    <string name="home_schedule_short">Timetable</string>
+    <string name="home_noise_short">Noise</string>
+    <string name="splash_tagline">Your guide around ETSIIT</string>
+    <string name="origin_label">I am at</string>
+    <string name="origin_entrance">ETSIIT entrance</string>
+    <string name="origin_title">Where are you now?</string>
+    <string name="go_to_place">Go to %1$s</string>
+    <string name="route_no_path">There is no route from the place you chose. Pick another starting point.</string>
+    <string name="route_already_here">You are already at %1$s.</string>
+    <string name="route_arrived_at">You have arrived at %1$s.</string>
+    <string name="route_walk_to">Head to %1$s.</string>
+    <string name="route_stairs_up">Go up the stairs to %1$s.</string>
+    <string name="route_stairs_down">Go down the stairs to %1$s.</string>
+    <string name="route_elevator">Take the elevator to %1$s.</string>
+    <string name="route_ramp">Use the ramp to %1$s.</string>
+    <string name="profile_friends_section">My profile for friends</string>
+    <string name="profile_friends_hint">Pick your tastes from the drop-downs. Your friends will see all of it when they scan your QR code.</string>
+    <string name="profile_my_qr">My QR code</string>
+    <string name="profile_my_friends">My friends</string>
+    <string name="my_qr_title">My QR code</string>
+    <string name="my_qr_hint">Show it to a friend: they scan it from "Scan QR" and add you with all your details.</string>
+    <string name="my_qr_shared">You share:\n%s</string>
+    <string name="my_qr_only_name">You have not chosen your details yet. Pick them in your profile.</string>
+    <string name="my_qr_edit">Choose what I share</string>
+    <string name="my_qr_scan">Scan a friend</string>
+    <string name="my_qr_cd">QR code of %s</string>
+    <string name="my_qr_error">The QR code could not be generated.</string>
+    <string name="friends_title">My friends</string>
+    <string name="friends_empty">You have not added anyone yet. Scan a friend\'s personal QR code.</string>
+    <string name="friends_scan">Scan a friend</string>
+    <string name="friends_mine">My QR</string>
+    <string name="friend_remove">Remove</string>
+    <string name="friend_remove_confirm">Remove %s from your friends?</string>
+    <string name="friend_only_name">They have not chosen their details yet.</string>
+    <string name="friend_add">Add as friend</string>
+    <string name="friend_update">Update details</string>
+    <string name="friend_added">%s added to your friends.</string>
+    <string name="friend_updated">%s details updated.</string>
+    <string name="friend_self">This is your own QR code. Scan a friend\'s.</string>
+    <string name="qr_friend_invalid">This friend code is not valid or comes from another version of the app.</string>
+    <string name="scan_my_qr">My QR</string>
+    <string name="scan_friends">Friends</string>
+    <string-array name="fav_categories">
+        <item>Favorite color</item>
+        <item>Favorite movie</item>
+        <item>Favorite series</item>
+        <item>Favorite music / artist</item>
+        <item>Favorite food</item>
+        <item>Favorite sport</item>
+        <item>Hobby</item>
+        <item>Favorite video game</item>
+        <item>Favorite book</item>
+        <item>Favorite subject</item>
+        <item>Favorite anime</item>
+        <item>Favorite spot at the ETSIIT</item>
+    </string-array>
+    <string name="fav_none">— Not chosen —</string>
+    <string-array name="fav_opts_color">
+        <item>Red</item>
+        <item>Orange</item>
+        <item>Yellow</item>
+        <item>Green</item>
+        <item>Blue</item>
+        <item>Purple</item>
+        <item>Pink</item>
+        <item>Black</item>
+        <item>White</item>
+        <item>Gray</item>
+        <item>Brown</item>
+        <item>Turquoise</item>
+    </string-array>
+    <string-array name="fav_opts_movie">
+        <item>Matrix</item>
+        <item>The Lord of the Rings</item>
+        <item>Harry Potter</item>
+        <item>Star Wars</item>
+        <item>Interstellar</item>
+        <item>Inception</item>
+        <item>Titanic</item>
+        <item>Jurassic Park</item>
+        <item>Toy Story</item>
+        <item>The Lion King</item>
+        <item>The Avengers</item>
+        <item>Pulp Fiction</item>
+        <item>The Godfather</item>
+        <item>Parasite</item>
+        <item>Spider-Man</item>
+        <item>Back to the Future</item>
+        <item>Gladiator</item>
+        <item>Avatar</item>
+        <item>Shrek</item>
+        <item>Coco</item>
+    </string-array>
+    <string-array name="fav_opts_series">
+        <item>Breaking Bad</item>
+        <item>Game of Thrones</item>
+        <item>Stranger Things</item>
+        <item>Money Heist</item>
+        <item>Friends</item>
+        <item>The Big Bang Theory</item>
+        <item>The Office</item>
+        <item>Black Mirror</item>
+        <item>The Mandalorian</item>
+        <item>The Simpsons</item>
+        <item>Peaky Blinders</item>
+        <item>The Last of Us</item>
+        <item>Dark</item>
+        <item>Sherlock</item>
+        <item>Rick and Morty</item>
+        <item>Squid Game</item>
+        <item>Lost</item>
+        <item>Arcane</item>
+    </string-array>
+    <string-array name="fav_opts_music">
+        <item>Pop</item>
+        <item>Rock</item>
+        <item>Rap / Hip hop</item>
+        <item>Reggaeton</item>
+        <item>Electronic</item>
+        <item>Indie</item>
+        <item>Flamenco</item>
+        <item>Metal</item>
+        <item>Jazz</item>
+        <item>Classical</item>
+        <item>R&amp;B</item>
+        <item>Country</item>
+        <item>K-pop</item>
+        <item>Punk</item>
+        <item>Trap</item>
+    </string-array>
+    <string-array name="fav_opts_food">
+        <item>Pizza</item>
+        <item>Burger</item>
+        <item>Pasta</item>
+        <item>Paella</item>
+        <item>Spanish omelette</item>
+        <item>Sushi</item>
+        <item>Tacos</item>
+        <item>Kebab</item>
+        <item>Salad</item>
+        <item>Croquettes</item>
+        <item>Ice cream</item>
+        <item>Chocolate</item>
+        <item>Ham</item>
+        <item>Rice</item>
+        <item>Lentils</item>
+        <item>Fried chicken</item>
+    </string-array>
+    <string-array name="fav_opts_sport">
+        <item>Football</item>
+        <item>Basketball</item>
+        <item>Tennis</item>
+        <item>Padel</item>
+        <item>Swimming</item>
+        <item>Cycling</item>
+        <item>Running</item>
+        <item>Gym</item>
+        <item>Volleyball</item>
+        <item>Handball</item>
+        <item>Climbing</item>
+        <item>Hiking</item>
+        <item>Yoga</item>
+        <item>Martial arts</item>
+        <item>Skiing</item>
+        <item>Rugby</item>
+    </string-array>
+    <string-array name="fav_opts_hobby">
+        <item>Video games</item>
+        <item>Reading</item>
+        <item>Movies</item>
+        <item>Music</item>
+        <item>Cooking</item>
+        <item>Traveling</item>
+        <item>Photography</item>
+        <item>Drawing</item>
+        <item>Coding</item>
+        <item>TV series</item>
+        <item>Dancing</item>
+        <item>Nature</item>
+        <item>Collecting</item>
+        <item>Theatre</item>
+        <item>Writing</item>
+    </string-array>
+    <string-array name="fav_opts_game">
+        <item>Minecraft</item>
+        <item>The Legend of Zelda</item>
+        <item>Mario Kart</item>
+        <item>EA Sports FC</item>
+        <item>Fortnite</item>
+        <item>League of Legends</item>
+        <item>Valorant</item>
+        <item>GTA V</item>
+        <item>Pokémon</item>
+        <item>Super Smash Bros.</item>
+        <item>Among Us</item>
+        <item>Call of Duty</item>
+        <item>Counter-Strike 2</item>
+        <item>Elden Ring</item>
+        <item>Hollow Knight</item>
+        <item>Stardew Valley</item>
+        <item>Overwatch</item>
+        <item>Rocket League</item>
+    </string-array>
+    <string-array name="fav_opts_book">
+        <item>Don Quixote</item>
+        <item>Harry Potter</item>
+        <item>The Lord of the Rings</item>
+        <item>1984</item>
+        <item>One Hundred Years of Solitude</item>
+        <item>The Little Prince</item>
+        <item>A Game of Thrones</item>
+        <item>Dune</item>
+        <item>Foundation</item>
+        <item>The Hobbit</item>
+        <item>The Pillars of the Earth</item>
+        <item>The Shadow of the Wind</item>
+        <item>Sapiens</item>
+        <item>Fahrenheit 451</item>
+        <item>Ready Player One</item>
+    </string-array>
+    <string-array name="fav_opts_subject">
+        <item>New Interaction Paradigms</item>
+        <item>Language Processors</item>
+        <item>Computer Vision</item>
+        <item>Machine Learning</item>
+        <item>Metaheuristics</item>
+        <item>Advanced Models of Computation</item>
+        <item>Knowledge Engineering</item>
+        <item>Intelligent Systems Techniques</item>
+    </string-array>
+    <string-array name="fav_opts_anime">
+        <item>One Piece</item>
+        <item>Naruto</item>
+        <item>Dragon Ball</item>
+        <item>Attack on Titan</item>
+        <item>Death Note</item>
+        <item>Fullmetal Alchemist</item>
+        <item>My Hero Academia</item>
+        <item>Demon Slayer</item>
+        <item>Jujutsu Kaisen</item>
+        <item>Bleach</item>
+        <item>One Punch Man</item>
+        <item>Hunter x Hunter</item>
+        <item>Spy x Family</item>
+        <item>Cowboy Bebop</item>
+        <item>Studio Ghibli</item>
+    </string-array>
+    <string-array name="fav_opts_place">
+        <item>Cafeteria</item>
+        <item>Dining hall</item>
+        <item>Library</item>
+        <item>Hall</item>
+        <item>Outdoor courtyard</item>
+        <item>Graduation Hall</item>
+        <item>Classrooms</item>
+    </string-array>
+    <string name="scan_kind_friend">Friend QR: add them and see their details</string>
+    <string name="scan_flash">Flashlight</string>
+    <string name="scan_flash_off">Light off</string>
+    <string name="qr_unknown_any">This QR code is not from an ETSIIT Go friend.</string>
+    <string name="friends_empty_title">You have no friends yet</string>
+    <string name="friends_home_none">No friends yet</string>
+    <string name="friends_home_one">%1$d friend: %2$s</string>
+    <string name="friends_home_many">%1$d friends: %2$s</string>
+
+    <!-- Direct phone-to-phone connection (Nearby: Bluetooth + Wi-Fi, no internet) -->
+    <string name="nb_rationale">To connect with your friends when you are close (Bluetooth and Wi‑Fi) the app needs the nearby devices permission. Nothing is sent to the internet.</string>
+    <string name="nb_denied_short">Without that permission there is no direct connection. The friend has been saved anyway.</string>
+    <string name="nb_pair_connecting">Connecting with %s…\nThey need to have their QR code open.</string>
+    <string name="nb_pair_skip">Skip</string>
+    <string name="nb_pair_ok">Connected with %s: you are now friends on both phones.</string>
+    <string name="nb_pair_failed">%s was saved, but a direct connection could not be made (they may need to open their QR or turn Bluetooth on).</string>
+    <string name="nb_near">● Nearby</string>
+    <string name="nb_near_at">● Nearby · at %s</string>
+    <string name="nb_status_off">Tap to look for friends nearby (Bluetooth and Wi‑Fi)</string>
+    <string name="nb_status_searching">Looking for friends nearby… Works without internet while this screen is open.</string>
+    <string name="nb_status_unavailable">Nearby search not available: turn Bluetooth on or check that the phone has Google Play Services. Tap to retry.</string>
+    <string name="nb_actions">Actions</string>
+    <string name="nb_take_me">Take me to %1$s (%2$s)</string>
+    <string name="nb_send_message">Send a quick message</string>
+    <string name="nb_message_sent">Message sent to %s.</string>
+    <string name="my_qr_link_on">Direct connection on: your friend just has to scan the code and you both get added.</string>
+    <string name="my_qr_link_off">No direct connection (missing permission, Bluetooth or Google Play Services). The code still works, but it only adds the person who scans it.</string>
+    <string name="my_qr_link_done">%s added you: you are friends now.</string>
+    <string-array name="nb_quick_messages">
+        <item>Lunch?</item>
+        <item>Coffee?</item>
+        <item>Where are you?</item>
+        <item>I am at the library</item>
+        <item>I will wait at the entrance</item>
+        <item>On my way</item>
+    </string-array>
+    <string name="demo_register_label">Demo: sign up as…</string>
+    <string name="demo_maria" translatable="false">María</string>
+    <string name="demo_antonio" translatable="false">Antonio</string>
+    <string name="demo_loaded">%s\'s details loaded. Tap Save to continue.</string>
+    <string name="demo_qr_waiting">Demo: in a few seconds %s will scan your QR…</string>
+    <string name="demo_already_friends">You and %s are friends.</string>
+    <string name="demo_scanned_title">%s has scanned your QR</string>
+    <string name="demo_scanned_msg">Do you want to accept this person as a friend?\n\n%s</string>
+    <string name="demo_accept">Accept</string>
+    <string name="demo_reject">Decline</string>
+    <string name="demo_rejected">Request declined.</string>
+    <string name="demo_waiting">Request sent to %s. Waiting for them to accept…</string>
+    <string name="demo_accepted">%s has accepted your request. You are now friends!</string>
+    <string name="route_follow_arrow">Follow the blue arrow.</string>
+    <string name="route_follow_arrow_last">Follow the blue arrow until you reach %1$s.</string>
+</resources>

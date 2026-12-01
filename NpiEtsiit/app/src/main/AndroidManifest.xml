@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Ubicación: saber si el usuario está en la facultad y guiarle desde la parada. -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <!-- Cámara: lectura de los códigos QR de las aulas. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- Micrófono: medir el nivel de ruido en la biblioteca (solo volumen, no se graba audio). -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Vibración al cambiar de paso (accesibilidad). -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- Comprobar si hay Internet antes de abrir enlaces web. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Conexión directa con amigos cercanos (Nearby Connections: Bluetooth + Wi-Fi, sin internet). -->
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation" />
+    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES" android:usesPermissionFlags="neverForLocation" />
+
+    <!-- La app funciona aunque falte algún hardware; los fallos se avisan al usuario. -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.location.gps" android:required="false" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.accelerometer" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.proximity" android:required="false" />
+
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO" />
+            <data android:scheme="mailto" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.Map" />
+        <activity android:name=".WelcomeActivity" android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.Map" />
+        <activity android:name=".ProfileActivity" android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".BrowseActivity" android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.Map" />
+        <activity android:name=".PlaceActivity" android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.Map" />
+        <activity android:name=".NavigationActivity" android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.Map" />
+        <activity android:name=".ScanActivity" android:screenOrientation="portrait" />
+        <activity android:name=".RoomInfoActivity" android:screenOrientation="portrait" />
+        <activity android:name=".CompassActivity" android:screenOrientation="portrait" />
+        <activity android:name=".FloorMapsActivity" android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.Map" />
+        <activity android:name=".NoiseActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ScheduleActivity" android:screenOrientation="portrait" />
+        <activity android:name=".MyQrActivity" android:screenOrientation="portrait" />
+        <activity android:name=".FriendsActivity" android:screenOrientation="portrait" />
+    </application>
+</manifest>
