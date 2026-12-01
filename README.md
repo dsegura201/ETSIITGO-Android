@@ -143,7 +143,3 @@ Las herramientas opcionales de generación de fotos y QR usan [Pillow](https://p
 
 - 📄 [Memoria técnica](./Memoria%20ETSIITGo.pdf)
 - 🎥 [Vídeo de la aplicación](./VideoApp.mp4)
-
-<p align="center">
-  Proyecto en equipo de 5 personas · Universidad de Granada · Curso 2026/27
-</p>
